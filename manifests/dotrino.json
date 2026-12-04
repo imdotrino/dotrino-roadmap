@@ -23,7 +23,7 @@
     "identity": {
       "repo": "imdotrino/dotrino-identity",
       "npm": "@dotrino/identity",
-      "current": "0.139.0",
+      "current": "0.140.0",
       "protocol": 1,
       "requires": {
         "proxy-client": ">=0.20.0"
@@ -41,14 +41,14 @@
     },
     "messenger": {
       "repo": "imdotrino/dotrino-messenger",
-      "current": "0.8.5",
+      "current": "0.9.0",
       "protocol": 2,
       "requires": {
         "identity": ">=0.117.0",
         "proxy-client": ">=0.45.1",
         "store": ">=0.12.3",
         "proxy": "1.6.1+",
-        "profile": ">=0.21.1"
+        "profile": ">=0.22.2"
       }
     },
     "messenger-android": {
@@ -131,7 +131,7 @@
     "profile": {
       "repo": "imdotrino/dotrino-profile",
       "npm": "@dotrino/profile",
-      "current": "0.21.2",
+      "current": "0.22.2",
       "protocol": 1,
       "requires": {
         "identity": ">=0.33.0",
@@ -163,10 +163,10 @@
     "remote-agent": {
       "repo": "imdotrino/dotrino-remote-agent",
       "npm": "@dotrino/remote-agent",
-      "current": "0.40.3",
+      "current": "0.41.1",
       "protocol": 1,
       "requires": {
-        "identity": ">=0.139.0",
+        "identity": ">=0.140.0",
         "vault": ">=0.115.0",
         "proxy-client": ">=0.46.0",
         "vaultd": ">=0.154.0",
@@ -190,11 +190,11 @@
     "terminal-agent": {
       "repo": "imdotrino/dotrino-terminal",
       "npm": "@dotrino/terminal-agent",
-      "current": "0.57.0",
+      "current": "0.58.1",
       "protocol": 2,
       "requires": {
-        "remote-agent": ">=0.40.1",
-        "identity": ">=0.139.0",
+        "remote-agent": ">=0.41.1",
+        "identity": ">=0.140.0",
         "vault": ">=0.115.0",
         "proxy-client": ">=0.49.0",
         "update": ">=0.9.4",
@@ -1314,6 +1314,30 @@
       "versions": "0.5.4",
       "why": "salió a npm sin su release de GitHub (el espejo falló antes de crearla): sin npm-integrity.json las piezas no pueden verificarla y no se actualizan a ella",
       "fix": "sube a @dotrino/tunnel 0.5.5"
+    },
+    {
+      "product": "remote-agent",
+      "versions": "0.41.0",
+      "why": "cuenta la maestra de la bóveda como uno de tus aparatos: le escribe un sobre que nadie abre y el proxio lo reparte, por duplicado, a los aparatos con papel",
+      "fix": "sube a @dotrino/remote-agent 0.41.1"
+    },
+    {
+      "product": "terminal-agent",
+      "versions": "0.58.0",
+      "why": "cuenta la maestra de la bóveda como uno de tus aparatos: le escribe un sobre que nadie abre y el proxio lo reparte, por duplicado, a los aparatos con papel (lo trae remote-agent 0.41.0)",
+      "fix": "sube a @dotrino/terminal-agent 0.58.1"
+    },
+    {
+      "product": "profile",
+      "versions": "0.22.0",
+      "why": "ownDevices cuenta la maestra de la bóveda como un aparato (sale un hilo sin nombre en el messenger)",
+      "fix": "sube a @dotrino/profile 0.22.2"
+    },
+    {
+      "product": "profile",
+      "versions": "0.22.1",
+      "why": "ownDevices cuenta la maestra de la bóveda como un aparato (sale un hilo sin nombre en el messenger)",
+      "fix": "sube a @dotrino/profile 0.22.2"
     }
   ]
 }
