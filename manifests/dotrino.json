@@ -349,7 +349,7 @@
     "vaultd": {
       "repo": "imdotrino/dotrino-vault",
       "npm": "@dotrino/vaultd",
-      "current": "0.198.0",
+      "current": "0.198.1",
       "protocol": 1,
       "requires": {
         "identity": ">=0.139.0",
