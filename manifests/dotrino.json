@@ -510,7 +510,7 @@
     "cards-engine": {
       "repo": "imdotrino/dotrino-cards",
       "npm": "@dotrino/cards",
-      "current": "0.1.0",
+      "current": "0.1.1",
       "protocol": 1,
       "requires": {}
     }
