@@ -347,7 +347,7 @@ export const MANIFESTS = Object.freeze({
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.196.0",
+        "current": "0.197.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.139.0",
@@ -358,7 +358,7 @@ export const MANIFESTS = Object.freeze({
           "opaque": ">=0.1.0",
           "roadmap": ">=0.4.58",
           "remote-agent": ">=0.24.0",
-          "update": ">=0.9.0"
+          "update": ">=0.13.0"
         }
       },
       "verifier": {
@@ -491,7 +491,7 @@ export const MANIFESTS = Object.freeze({
       "update": {
         "repo": "imdotrino/dotrino-update",
         "npm": "@dotrino/update",
-        "current": "0.12.2",
+        "current": "0.13.0",
         "protocol": 1,
         "requires": {}
       },
@@ -518,7 +518,7 @@ export const MANIFESTS = Object.freeze({
       "cards-engine": {
         "repo": "imdotrino/dotrino-cards",
         "npm": "@dotrino/cards",
-        "current": "0.1.0",
+        "current": "0.1.1",
         "protocol": 1,
         "requires": {}
       }
