@@ -501,7 +501,7 @@ export const MANIFESTS = Object.freeze({
       "update": {
         "repo": "imdotrino/dotrino-update",
         "npm": "@dotrino/update",
-        "current": "0.14.0",
+        "current": "0.15.0",
         "protocol": 1,
         "requires": {}
       },
