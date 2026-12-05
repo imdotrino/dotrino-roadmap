@@ -49,7 +49,7 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.9.5",
+        "current": "0.9.6",
         "protocol": 2,
         "requires": {
           "identity": ">=0.117.0",
@@ -258,7 +258,7 @@ export const MANIFESTS = Object.freeze({
       },
       "terminal-desktop": {
         "repo": "imdotrino/dotrino-terminal",
-        "current": "0.2.93",
+        "current": "0.2.94",
         "protocol": 1,
         "requires": {
           "terminal-agent": ">=0.37.0"
@@ -314,7 +314,7 @@ export const MANIFESTS = Object.freeze({
       "store": {
         "repo": "imdotrino/dotrino-store",
         "npm": "@dotrino/store",
-        "current": "0.14.3",
+        "current": "0.15.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.91.0",
@@ -357,7 +357,7 @@ export const MANIFESTS = Object.freeze({
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.197.1",
+        "current": "0.198.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.139.0",
@@ -501,7 +501,7 @@ export const MANIFESTS = Object.freeze({
       "update": {
         "repo": "imdotrino/dotrino-update",
         "npm": "@dotrino/update",
-        "current": "0.13.0",
+        "current": "0.14.0",
         "protocol": 1,
         "requires": {}
       },
