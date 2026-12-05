@@ -46,5 +46,10 @@
   },
   "dependencies": {
     "@dotrino/update": "0.12.1"
+  },
+  "dotrino": {
+    "release": {
+      "check": "npm ci && npm run type-check && npm test && node bin/dotrino-roadmap.js check"
+    }
   }
 }
