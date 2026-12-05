@@ -31,7 +31,7 @@ export const MANIFESTS = Object.freeze({
       "identity": {
         "repo": "imdotrino/dotrino-identity",
         "npm": "@dotrino/identity",
-        "current": "0.140.0",
+        "current": "0.140.1",
         "protocol": 1,
         "requires": {
           "proxy-client": ">=0.20.0"
@@ -400,7 +400,7 @@ export const MANIFESTS = Object.freeze({
       },
       "passmanager-extension": {
         "repo": "imdotrino/dotrino-passmanager",
-        "current": "0.64.0",
+        "current": "0.64.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.138.0",
@@ -1364,6 +1364,18 @@ export const MANIFESTS = Object.freeze({
         "versions": "0.22.1",
         "why": "ownDevices cuenta la maestra de la bóveda como un aparato (sale un hilo sin nombre en el messenger)",
         "fix": "sube a @dotrino/profile 0.22.2"
+      },
+      {
+        "product": "identity",
+        "versions": "0.140.0",
+        "why": "en un service worker (la extensión de contraseñas) encKeyId usaba import() dinámico: cada sobre salía sin destinatarios y la bóveda lo descartaba en silencio",
+        "fix": "sube a @dotrino/identity 0.140.1"
+      },
+      {
+        "product": "passmanager-extension",
+        "versions": "0.64.0",
+        "why": "lleva el núcleo de identity 0.140.0: ningún pedido de contraseñas llega a la bóveda (se queda en «esperando a tu bóveda»)",
+        "fix": "sube a la extensión 0.64.1"
       }
     ]
   }
