@@ -49,7 +49,7 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.9.3",
+        "current": "0.9.5",
         "protocol": 2,
         "requires": {
           "identity": ">=0.117.0",
@@ -102,6 +102,16 @@ export const MANIFESTS = Object.freeze({
           "identity": ">=0.138.0",
           "store": ">=0.14.3",
           "topbar": ">=0.17.3"
+        }
+      },
+      "songbook": {
+        "repo": "imdotrino/dotrino-songbook",
+        "current": "0.1.0",
+        "protocol": 1,
+        "requires": {
+          "identity": ">=0.140.1",
+          "store": ">=0.14.3",
+          "topbar": ">=0.18.0"
         }
       },
       "notes-android": {
@@ -161,7 +171,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.49.2",
+        "current": "0.50.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -174,7 +184,7 @@ export const MANIFESTS = Object.freeze({
         "current": "0.41.2",
         "protocol": 1,
         "requires": {
-          "identity": ">=0.140.0",
+          "identity": ">=0.140.1",
           "vault": ">=0.115.0",
           "proxy-client": ">=0.46.0",
           "vaultd": ">=0.154.0",
@@ -198,11 +208,11 @@ export const MANIFESTS = Object.freeze({
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.58.2",
+        "current": "0.58.3",
         "protocol": 2,
         "requires": {
           "remote-agent": ">=0.41.1",
-          "identity": ">=0.140.0",
+          "identity": ">=0.140.1",
           "vault": ">=0.115.0",
           "proxy-client": ">=0.49.0",
           "update": ">=0.9.4",
@@ -331,7 +341,7 @@ export const MANIFESTS = Object.freeze({
       "vault": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vault",
-        "current": "0.123.0",
+        "current": "0.123.1",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.105.0",
@@ -347,7 +357,7 @@ export const MANIFESTS = Object.freeze({
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.197.0",
+        "current": "0.197.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.139.0",
@@ -373,7 +383,7 @@ export const MANIFESTS = Object.freeze({
       "passmanager": {
         "repo": "imdotrino/dotrino-passmanager",
         "npm": "@dotrino/passmanager",
-        "current": "0.19.1",
+        "current": "0.19.2",
         "protocol": 1,
         "requires": {
           "identity": ">=0.117.2",
@@ -400,7 +410,7 @@ export const MANIFESTS = Object.freeze({
       },
       "passmanager-extension": {
         "repo": "imdotrino/dotrino-passmanager",
-        "current": "0.64.1",
+        "current": "0.64.2",
         "protocol": 1,
         "requires": {
           "identity": ">=0.138.0",
@@ -509,7 +519,7 @@ export const MANIFESTS = Object.freeze({
         "current": "0.1.0",
         "protocol": 1,
         "requires": {
-          "identity": ">=0.140.0",
+          "identity": ">=0.140.1",
           "store": ">=0.14.3",
           "topbar": ">=0.17.3",
           "cards-engine": ">=0.1.0"
