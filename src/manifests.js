@@ -31,7 +31,7 @@ export const MANIFESTS = Object.freeze({
       "identity": {
         "repo": "imdotrino/dotrino-identity",
         "npm": "@dotrino/identity",
-        "current": "0.139.0",
+        "current": "0.140.0",
         "protocol": 1,
         "requires": {
           "proxy-client": ">=0.20.0"
@@ -49,14 +49,14 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.8.5",
+        "current": "0.9.3",
         "protocol": 2,
         "requires": {
           "identity": ">=0.117.0",
           "proxy-client": ">=0.45.1",
           "store": ">=0.12.3",
           "proxy": "1.6.1+",
-          "profile": ">=0.21.1"
+          "profile": ">=0.22.2"
         }
       },
       "messenger-android": {
@@ -139,7 +139,7 @@ export const MANIFESTS = Object.freeze({
       "profile": {
         "repo": "imdotrino/dotrino-profile",
         "npm": "@dotrino/profile",
-        "current": "0.21.2",
+        "current": "0.22.2",
         "protocol": 1,
         "requires": {
           "identity": ">=0.33.0",
@@ -171,10 +171,10 @@ export const MANIFESTS = Object.freeze({
       "remote-agent": {
         "repo": "imdotrino/dotrino-remote-agent",
         "npm": "@dotrino/remote-agent",
-        "current": "0.40.3",
+        "current": "0.41.2",
         "protocol": 1,
         "requires": {
-          "identity": ">=0.139.0",
+          "identity": ">=0.140.0",
           "vault": ">=0.115.0",
           "proxy-client": ">=0.46.0",
           "vaultd": ">=0.154.0",
@@ -198,11 +198,11 @@ export const MANIFESTS = Object.freeze({
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.57.0",
+        "current": "0.58.2",
         "protocol": 2,
         "requires": {
-          "remote-agent": ">=0.40.1",
-          "identity": ">=0.139.0",
+          "remote-agent": ">=0.41.1",
+          "identity": ">=0.140.0",
           "vault": ">=0.115.0",
           "proxy-client": ">=0.49.0",
           "update": ">=0.9.4",
@@ -321,7 +321,7 @@ export const MANIFESTS = Object.freeze({
       "topbar": {
         "repo": "imdotrino/dotrino-topbar",
         "npm": "@dotrino/topbar",
-        "current": "0.17.3",
+        "current": "0.18.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.96.1",
@@ -331,7 +331,7 @@ export const MANIFESTS = Object.freeze({
       "vault": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vault",
-        "current": "0.121.3",
+        "current": "0.123.0",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.105.0",
@@ -340,20 +340,20 @@ export const MANIFESTS = Object.freeze({
           "opaque": ">=0.1.0",
           "compat": ">=0.5.0",
           "roadmap": ">=0.4.26",
-          "passmanager": ">=0.18.6",
+          "passmanager": ">=0.19.1",
           "store": ">=0.13.0"
         }
       },
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.194.2",
+        "current": "0.196.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.139.0",
           "proxy-client": ">=0.47.0",
           "store": ">=0.13.0",
-          "passmanager": ">=0.18.6",
+          "passmanager": ">=0.19.1",
           "compat": ">=0.5.0",
           "opaque": ">=0.1.0",
           "roadmap": ">=0.4.58",
@@ -373,7 +373,7 @@ export const MANIFESTS = Object.freeze({
       "passmanager": {
         "repo": "imdotrino/dotrino-passmanager",
         "npm": "@dotrino/passmanager",
-        "current": "0.18.6",
+        "current": "0.19.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.117.2",
@@ -400,7 +400,7 @@ export const MANIFESTS = Object.freeze({
       },
       "passmanager-extension": {
         "repo": "imdotrino/dotrino-passmanager",
-        "current": "0.62.0",
+        "current": "0.64.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.138.0",
@@ -503,6 +503,24 @@ export const MANIFESTS = Object.freeze({
         "requires": {
           "update": ">=0.12.1"
         }
+      },
+      "cards": {
+        "repo": "imdotrino/dotrino-cards",
+        "current": "0.1.0",
+        "protocol": 1,
+        "requires": {
+          "identity": ">=0.140.0",
+          "store": ">=0.14.3",
+          "topbar": ">=0.17.3",
+          "cards-engine": ">=0.1.0"
+        }
+      },
+      "cards-engine": {
+        "repo": "imdotrino/dotrino-cards",
+        "npm": "@dotrino/cards",
+        "current": "0.1.0",
+        "protocol": 1,
+        "requires": {}
       }
     },
     "broken": [
@@ -1322,6 +1340,30 @@ export const MANIFESTS = Object.freeze({
         "versions": "0.5.4",
         "why": "salió a npm sin su release de GitHub (el espejo falló antes de crearla): sin npm-integrity.json las piezas no pueden verificarla y no se actualizan a ella",
         "fix": "sube a @dotrino/tunnel 0.5.5"
+      },
+      {
+        "product": "remote-agent",
+        "versions": "0.41.0",
+        "why": "cuenta la maestra de la bóveda como uno de tus aparatos: le escribe un sobre que nadie abre y el proxio lo reparte, por duplicado, a los aparatos con papel",
+        "fix": "sube a @dotrino/remote-agent 0.41.1"
+      },
+      {
+        "product": "terminal-agent",
+        "versions": "0.58.0",
+        "why": "cuenta la maestra de la bóveda como uno de tus aparatos: le escribe un sobre que nadie abre y el proxio lo reparte, por duplicado, a los aparatos con papel (lo trae remote-agent 0.41.0)",
+        "fix": "sube a @dotrino/terminal-agent 0.58.1"
+      },
+      {
+        "product": "profile",
+        "versions": "0.22.0",
+        "why": "ownDevices cuenta la maestra de la bóveda como un aparato (sale un hilo sin nombre en el messenger)",
+        "fix": "sube a @dotrino/profile 0.22.2"
+      },
+      {
+        "product": "profile",
+        "versions": "0.22.1",
+        "why": "ownDevices cuenta la maestra de la bóveda como un aparato (sale un hilo sin nombre en el messenger)",
+        "fix": "sube a @dotrino/profile 0.22.2"
       }
     ]
   }
