@@ -98,7 +98,7 @@
     },
     "songbook": {
       "repo": "imdotrino/dotrino-songbook",
-      "current": "0.1.4",
+      "current": "0.1.5",
       "protocol": 1,
       "requires": {
         "identity": ">=0.140.1",
