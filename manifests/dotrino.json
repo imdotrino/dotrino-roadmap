@@ -242,7 +242,7 @@
     },
     "terminal-android": {
       "repo": "imdotrino/dotrino-terminal",
-      "current": "0.13.8",
+      "current": "0.15.1",
       "protocol": 1,
       "requires": {
         "terminal-agent": ">=0.37.0"
