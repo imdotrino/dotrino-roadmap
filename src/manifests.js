@@ -22,10 +22,10 @@ export const MANIFESTS = Object.freeze({
       "env": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/env",
-        "current": "0.123.7",
+        "current": "0.123.8",
         "protocol": 1,
         "requires": {
-          "vault": ">=0.123.7"
+          "vault": ">=0.123.8"
         }
       },
       "identity": {
@@ -341,7 +341,7 @@ export const MANIFESTS = Object.freeze({
       "vault": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vault",
-        "current": "0.123.7",
+        "current": "0.123.8",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.105.0",
@@ -357,7 +357,7 @@ export const MANIFESTS = Object.freeze({
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.199.8",
+        "current": "0.199.9",
         "protocol": 1,
         "requires": {
           "identity": ">=0.139.0",
