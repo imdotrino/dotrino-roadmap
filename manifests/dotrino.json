@@ -14,7 +14,7 @@
     "env": {
       "repo": "imdotrino/dotrino-vault",
       "npm": "@dotrino/env",
-      "current": "0.121.2",
+      "current": "0.123.4",
       "protocol": 1,
       "requires": {
         "vault": ">=0.118.0"
@@ -333,7 +333,7 @@
     "vault": {
       "repo": "imdotrino/dotrino-vault",
       "npm": "@dotrino/vault",
-      "current": "0.123.3",
+      "current": "0.123.4",
       "protocol": 1,
       "requires": {
         "vaultd": ">=0.105.0",
@@ -349,7 +349,7 @@
     "vaultd": {
       "repo": "imdotrino/dotrino-vault",
       "npm": "@dotrino/vaultd",
-      "current": "0.199.3",
+      "current": "0.199.6",
       "protocol": 1,
       "requires": {
         "identity": ">=0.139.0",
@@ -360,7 +360,7 @@
         "opaque": ">=0.1.0",
         "roadmap": ">=0.4.58",
         "remote-agent": ">=0.24.0",
-        "update": ">=0.13.0"
+        "update": ">=0.14.0"
       }
     },
     "verifier": {
