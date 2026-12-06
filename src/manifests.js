@@ -277,14 +277,13 @@ export const MANIFESTS = Object.freeze({
         "repo": "imdotrino/dotrino-ia",
         "npm": "@dotrino/ia-agent",
         "deprecated": "2026-10-07: retired, replaced by terminal-agent (dotrino-terminal)",
-        "current": "0.10.0",
+        "current": "0.9.2",
         "protocol": 1,
         "requires": {
-          "remote-agent": ">=0.45.0",
+          "remote-agent": ">=0.24.0",
           "identity": ">=0.126.2",
           "vault": ">=0.87.0",
-          "proxy-client": ">=0.42.1",
-          "update": ">=0.12.1"
+          "proxy-client": ">=0.42.1"
         }
       },
       "content": {
