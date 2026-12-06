@@ -250,7 +250,7 @@
     },
     "terminal-desktop": {
       "repo": "imdotrino/dotrino-terminal",
-      "current": "0.2.94",
+      "current": "0.2.95",
       "protocol": 1,
       "requires": {
         "terminal-agent": ">=0.37.0"
@@ -493,7 +493,7 @@
     "update": {
       "repo": "imdotrino/dotrino-update",
       "npm": "@dotrino/update",
-      "current": "0.16.0",
+      "current": "0.17.0",
       "protocol": 1,
       "requires": {}
     },
