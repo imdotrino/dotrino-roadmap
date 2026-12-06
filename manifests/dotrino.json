@@ -41,7 +41,7 @@
     },
     "messenger": {
       "repo": "imdotrino/dotrino-messenger",
-      "current": "0.9.9",
+      "current": "0.10.1",
       "protocol": 2,
       "requires": {
         "identity": ">=0.117.0",
@@ -163,7 +163,7 @@
     "proxy-client": {
       "repo": "imdotrino/dotrino-proxy-client",
       "npm": "@dotrino/proxy-client",
-      "current": "0.50.0",
+      "current": "0.51.0",
       "protocol": 2,
       "requires": {
         "identity": ">=0.53.0",
