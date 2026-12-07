@@ -115,7 +115,7 @@ export const MANIFESTS = Object.freeze({
       },
       "songbook": {
         "repo": "imdotrino/dotrino-songbook",
-        "current": "0.1.16",
+        "current": "0.1.17",
         "protocol": 1,
         "requires": {
           "identity": ">=0.140.1",
