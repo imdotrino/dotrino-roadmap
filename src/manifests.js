@@ -22,7 +22,7 @@ export const MANIFESTS = Object.freeze({
       "env": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/env",
-        "current": "0.126.0",
+        "current": "0.127.1",
         "protocol": 1,
         "requires": {
           "vault": ">=0.125.0"
@@ -378,7 +378,7 @@ export const MANIFESTS = Object.freeze({
       "vault": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vault",
-        "current": "0.127.0",
+        "current": "0.127.1",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.105.0",
@@ -394,7 +394,7 @@ export const MANIFESTS = Object.freeze({
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.204.0",
+        "current": "0.204.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.144.0",
@@ -1459,25 +1459,25 @@ export const MANIFESTS = Object.freeze({
         "product": "vaultd",
         "versions": "0.202.0",
         "why": "con el proxio 1.12.0 (tope de ~832 KB por mensaje) el aviso del acta a las otras bóvedas de la cuenta (hasta 900 KB) se pierde sin error: una bóveda hermana se queda en un acta vieja y niega con «stale-record» los papeles nuevos (el cajón transport, la renovación)",
-        "fix": "sube a vaultd 0.204.0"
+        "fix": "sube a vaultd 0.204.1"
       },
       {
         "product": "vaultd",
         "versions": "0.203.0",
         "why": "con el proxio 1.12.0 (tope de ~832 KB por mensaje) el aviso del acta a las otras bóvedas de la cuenta (hasta 900 KB) se pierde sin error: una bóveda hermana se queda en un acta vieja y niega con «stale-record» los papeles nuevos (el cajón transport, la renovación)",
-        "fix": "sube a vaultd 0.204.0"
+        "fix": "sube a vaultd 0.204.1"
       },
       {
         "product": "vault",
         "versions": "0.125.0",
         "why": "con el proxio 1.12.0 (tope de ~832 KB por mensaje) el aviso del acta a las otras bóvedas de la cuenta (hasta 900 KB) se pierde sin error: una bóveda hermana se queda en un acta vieja y niega con «stale-record» los papeles nuevos (el cajón transport, la renovación)",
-        "fix": "sube a @dotrino/vault 0.127.0"
+        "fix": "sube a @dotrino/vault 0.127.1"
       },
       {
         "product": "vault",
         "versions": "0.126.0",
         "why": "con el proxio 1.12.0 (tope de ~832 KB por mensaje) el aviso del acta a las otras bóvedas de la cuenta (hasta 900 KB) se pierde sin error: una bóveda hermana se queda en un acta vieja y niega con «stale-record» los papeles nuevos (el cajón transport, la renovación)",
-        "fix": "sube a @dotrino/vault 0.127.0"
+        "fix": "sube a @dotrino/vault 0.127.1"
       }
     ]
   }
