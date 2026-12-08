@@ -65,7 +65,7 @@ export const MANIFESTS = Object.freeze({
         "protocol": 2,
         "requires": {
           "proxy": "1.1.0+",
-          "native": ">=0.61.0"
+          "native": ">=0.62.0"
         }
       },
       "messenger-ios": {
