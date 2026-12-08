@@ -22,7 +22,7 @@ export const MANIFESTS = Object.freeze({
       "env": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/env",
-        "current": "0.127.2",
+        "current": "0.128.1",
         "protocol": 1,
         "requires": {
           "vault": ">=0.125.0"
@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.57.0",
+        "current": "0.57.1",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -217,7 +217,7 @@ export const MANIFESTS = Object.freeze({
       "remote-agent": {
         "repo": "imdotrino/dotrino-remote-agent",
         "npm": "@dotrino/remote-agent",
-        "current": "0.50.0",
+        "current": "0.51.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.145.0",
@@ -244,7 +244,7 @@ export const MANIFESTS = Object.freeze({
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.63.1",
+        "current": "0.64.0",
         "protocol": 2,
         "requires": {
           "remote-agent": ">=0.50.0",
@@ -329,7 +329,7 @@ export const MANIFESTS = Object.freeze({
       "sealers": {
         "repo": "imdotrino/dotrino-sealers",
         "npm": "@dotrino/sealers",
-        "current": "0.12.0",
+        "current": "0.13.0",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.45.0",
@@ -378,7 +378,7 @@ export const MANIFESTS = Object.freeze({
       "vault": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vault",
-        "current": "0.127.2",
+        "current": "0.128.1",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.105.0",
@@ -394,7 +394,7 @@ export const MANIFESTS = Object.freeze({
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.204.2",
+        "current": "0.205.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.144.0",
