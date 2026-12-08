@@ -49,7 +49,7 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.12.3",
+        "current": "0.13.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.144.1",
