@@ -41,11 +41,11 @@
     },
     "messenger": {
       "repo": "imdotrino/dotrino-messenger",
-      "current": "0.12.2",
+      "current": "0.12.3",
       "protocol": 2,
       "requires": {
-        "identity": ">=0.143.1",
-        "proxy-client": ">=0.56.0",
+        "identity": ">=0.144.1",
+        "proxy-client": ">=0.57.0",
         "store": ">=0.12.3",
         "proxy": "1.6.1+",
         "profile": ">=0.22.2"
@@ -56,7 +56,8 @@
       "current": "0.5.2",
       "protocol": 2,
       "requires": {
-        "proxy": "1.1.0+"
+        "proxy": "1.1.0+",
+        "native": ">=0.61.0"
       }
     },
     "messenger-ios": {
@@ -64,7 +65,8 @@
       "current": "0.5.2",
       "protocol": 2,
       "requires": {
-        "proxy": "1.1.0+"
+        "proxy": "1.1.0+",
+        "native": ">=0.61.0"
       }
     },
     "native": {
@@ -197,7 +199,7 @@
     "proxy-client": {
       "repo": "imdotrino/dotrino-proxy-client",
       "npm": "@dotrino/proxy-client",
-      "current": "0.56.0",
+      "current": "0.57.0",
       "protocol": 2,
       "requires": {
         "identity": ">=0.53.0",
