@@ -449,7 +449,7 @@ export const MANIFESTS = Object.freeze({
       },
       "passmanager-extension": {
         "repo": "imdotrino/dotrino-passmanager",
-        "current": "0.64.4",
+        "current": "0.64.6",
         "protocol": 1,
         "requires": {
           "identity": ">=0.140.4",
