@@ -22,10 +22,10 @@ export const MANIFESTS = Object.freeze({
       "env": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/env",
-        "current": "0.130.2",
+        "current": "0.131.0",
         "protocol": 1,
         "requires": {
-          "vault": ">=0.130.2"
+          "vault": ">=0.131.0"
         }
       },
       "identity": {
@@ -344,7 +344,7 @@ export const MANIFESTS = Object.freeze({
       "roadmap": {
         "repo": "imdotrino/dotrino-roadmap",
         "npm": "@dotrino/roadmap",
-        "current": "0.4.96",
+        "current": "0.4.104",
         "protocol": 1,
         "requires": {
           "compat": "0.4.0+"
@@ -380,32 +380,32 @@ export const MANIFESTS = Object.freeze({
       "vault": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vault",
-        "current": "0.130.2",
+        "current": "0.131.0",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.105.0",
-          "proxy-client": ">=0.61.1",
-          "identity": ">=0.144.0",
+          "proxy-client": ">=0.62.4",
+          "identity": ">=0.146.1",
           "opaque": ">=0.1.0",
           "compat": ">=0.5.0",
-          "roadmap": ">=0.4.26",
-          "passmanager": ">=0.19.1",
+          "roadmap": ">=0.4.104",
+          "passmanager": ">=0.19.2",
           "store": ">=0.13.0"
         }
       },
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.206.3",
+        "current": "0.207.0",
         "protocol": 1,
         "requires": {
-          "identity": ">=0.144.0",
-          "proxy-client": ">=0.61.1",
-          "store": ">=0.13.0",
-          "passmanager": ">=0.19.1",
+          "identity": ">=0.146.1",
+          "proxy-client": ">=0.62.4",
+          "store": ">=0.15.1",
+          "passmanager": ">=0.19.2",
           "compat": ">=0.5.0",
           "opaque": ">=0.1.0",
-          "roadmap": ">=0.4.58",
+          "roadmap": ">=0.4.104",
           "remote-agent": ">=0.24.0",
           "update": ">=0.14.0"
         }
