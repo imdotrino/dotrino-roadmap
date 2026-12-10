@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.61.2",
+        "current": "0.62.4",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -245,7 +245,7 @@ export const MANIFESTS = Object.freeze({
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.67.3",
+        "current": "0.67.5",
         "protocol": 2,
         "requires": {
           "remote-agent": ">=0.54.0",
@@ -1504,6 +1504,17 @@ export const MANIFESTS = Object.freeze({
         "versions": "0.53.0",
         "why": "el perfil propio (own-profile) empareja con el papel en vault:read: el agente rechaza el saludo del aparato recién admitido (unauthorized: scope)",
         "fix": "sube a @dotrino/remote-agent 0.53.1"
+      },
+      {
+        "product": "proxy-client",
+        "versions": [
+          "0.62.0",
+          "0.62.1",
+          "0.62.2",
+          "0.62.3"
+        ],
+        "why": "un canal del socket local que terminaba de saludar después de close() quedaba vivo en un cliente cerrado y se tragaba lo que le mandaban (la bóveda alojada perdía los cajones de su hermana); 0.62.3 además soltaba el saludo y un proceso que esperaba la respuesta terminaba antes",
+        "fix": "sube a @dotrino/proxy-client 0.62.4"
       }
     ]
   }
