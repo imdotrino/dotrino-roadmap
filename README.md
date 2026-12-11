@@ -61,6 +61,12 @@ Si los rangos también vetaran, algún día una puerta diría que sí y la otra 
 
 ## El chequeo de CI
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```sh
 npx --yes @dotrino/roadmap@latest check        # en la carpeta con el package-lock.json
 #   [--product <p>] [--dir <carpeta>]
