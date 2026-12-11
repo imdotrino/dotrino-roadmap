@@ -79,7 +79,7 @@ export const MANIFESTS = Object.freeze({
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.67.0",
+        "current": "0.67.1",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.63.1",
+        "current": "0.64.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
