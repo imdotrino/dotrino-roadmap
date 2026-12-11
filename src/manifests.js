@@ -61,7 +61,7 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger-android": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.15.0",
+        "current": "0.19.0",
         "protocol": 2,
         "requires": {
           "proxy": "1.1.0+",
