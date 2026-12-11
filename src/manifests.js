@@ -79,11 +79,11 @@ export const MANIFESTS = Object.freeze({
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.66.0",
+        "current": "0.67.0",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
-          "proxy": "1.1.0+"
+          "proxy": "1.6.0+"
         }
       },
       "messenger-extension": {
@@ -207,11 +207,11 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.62.4",
+        "current": "0.63.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
-          "proxy": "1.1.0+"
+          "proxy": "1.6.0+"
         }
       },
       "remote-agent": {
