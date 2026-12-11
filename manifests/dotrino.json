@@ -41,11 +41,11 @@
     },
     "messenger": {
       "repo": "imdotrino/dotrino-messenger",
-      "current": "0.16.0",
+      "current": "0.17.0",
       "protocol": 2,
       "requires": {
         "identity": ">=0.146.0",
-        "proxy-client": ">=0.66.0",
+        "proxy-client": ">=0.67.0",
         "store": ">=0.12.3",
         "proxy": "1.6.1+",
         "profile": ">=0.22.2"
@@ -71,7 +71,7 @@
     },
     "native": {
       "repo": "imdotrino/dotrino-native",
-      "current": "0.69.0",
+      "current": "0.70.0",
       "protocol": 1,
       "requires": {
         "vaultd": ">=0.200.0",
@@ -199,7 +199,7 @@
     "proxy-client": {
       "repo": "imdotrino/dotrino-proxy-client",
       "npm": "@dotrino/proxy-client",
-      "current": "0.66.0",
+      "current": "0.67.0",
       "protocol": 2,
       "requires": {
         "identity": ">=0.53.0",
