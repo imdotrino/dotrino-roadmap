@@ -217,7 +217,7 @@ export const MANIFESTS = Object.freeze({
       "remote-agent": {
         "repo": "imdotrino/dotrino-remote-agent",
         "npm": "@dotrino/remote-agent",
-        "current": "0.56.0",
+        "current": "0.57.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.145.0",
@@ -341,7 +341,7 @@ export const MANIFESTS = Object.freeze({
       "sealers": {
         "repo": "imdotrino/dotrino-sealers",
         "npm": "@dotrino/sealers",
-        "current": "0.13.0",
+        "current": "0.14.0",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.45.0",
