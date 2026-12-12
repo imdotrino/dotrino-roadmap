@@ -49,37 +49,37 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.19.0",
+        "current": "0.20.1",
         "protocol": 2,
         "requires": {
           "identity": ">=0.146.0",
-          "proxy-client": ">=0.68.1",
+          "proxy-client": ">=0.69.0",
           "store": ">=0.12.3",
           "proxy": "1.6.1+",
-          "profile": ">=0.22.2"
+          "profile": ">=0.22.3"
         }
       },
       "messenger-android": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.19.0",
+        "current": "0.20.1",
         "protocol": 2,
         "requires": {
           "proxy": "1.1.0+",
-          "native": ">=0.62.0"
+          "native": ">=0.72.1"
         }
       },
       "messenger-ios": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.19.0",
+        "current": "0.20.1",
         "protocol": 2,
         "requires": {
           "proxy": "1.1.0+",
-          "native": ">=0.63.0"
+          "native": ">=0.72.1"
         }
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.71.0",
+        "current": "0.72.1",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
@@ -169,7 +169,7 @@ export const MANIFESTS = Object.freeze({
       "notifications": {
         "repo": "imdotrino/dotrino-notifications",
         "npm": "@dotrino/notifications",
-        "current": "0.7.3",
+        "current": "0.8.0",
         "protocol": 2,
         "requires": {
           "proxy-client": ">=0.20.0"
@@ -185,7 +185,7 @@ export const MANIFESTS = Object.freeze({
       "profile": {
         "repo": "imdotrino/dotrino-profile",
         "npm": "@dotrino/profile",
-        "current": "0.22.2",
+        "current": "0.22.3",
         "protocol": 1,
         "requires": {
           "identity": ">=0.33.0",
@@ -194,7 +194,7 @@ export const MANIFESTS = Object.freeze({
       },
       "proxy": {
         "repo": "imdotrino/dotrino-proxy",
-        "current": "1.14.1",
+        "current": "1.15.0",
         "protocol": 3,
         "requires": {
           "vault": ">=0.87.0",
@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.68.1",
+        "current": "0.69.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
