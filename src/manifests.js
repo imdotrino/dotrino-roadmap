@@ -241,7 +241,7 @@ export const MANIFESTS = Object.freeze({
       "tunnel": {
         "repo": "imdotrino/dotrino-tunnel",
         "npm": "@dotrino/tunnel",
-        "current": "0.5.5",
+        "current": "0.5.7",
         "protocol": 2,
         "requires": {
           "identity": ">=0.127.0",
@@ -249,20 +249,20 @@ export const MANIFESTS = Object.freeze({
           "vault": ">=0.115.0",
           "proxy-client": ">=0.44.1",
           "store": ">=0.12.3",
-          "update": ">=0.9.2"
+          "update": ">=0.19.0"
         }
       },
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.70.0",
+        "current": "0.71.0",
         "protocol": 2,
         "requires": {
           "remote-agent": ">=0.55.0",
           "identity": ">=0.146.1",
           "vault": ">=0.130.2",
           "proxy-client": ">=0.68.1",
-          "update": ">=0.9.4",
+          "update": ">=0.19.0",
           "vaultd": ">=0.142.0",
           "store": ">=0.13.0"
         }
@@ -270,14 +270,14 @@ export const MANIFESTS = Object.freeze({
       "remote-desktop-agent": {
         "repo": "imdotrino/dotrino-remote-desktop",
         "npm": "@dotrino/remote-desktop-agent",
-        "current": "0.11.0",
+        "current": "0.11.1",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.45.0",
           "proxy-client": ">=0.49.0",
           "identity": ">=0.139.0",
           "vault": ">=0.115.0",
-          "update": ">=0.9.4"
+          "update": ">=0.19.0"
         }
       },
       "remote-desktop-desktop": {
@@ -306,7 +306,7 @@ export const MANIFESTS = Object.freeze({
       },
       "terminal-desktop": {
         "repo": "imdotrino/dotrino-terminal",
-        "current": "0.2.95",
+        "current": "0.2.96",
         "protocol": 1,
         "requires": {
           "terminal-agent": ">=0.37.0"
@@ -328,33 +328,33 @@ export const MANIFESTS = Object.freeze({
       "content": {
         "repo": "imdotrino/dotrino-content",
         "npm": "@dotrino/content",
-        "current": "0.8.0",
+        "current": "0.8.1",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.45.0",
           "identity": ">=0.126.2",
           "vault": ">=0.115.0",
           "proxy-client": ">=0.42.1",
-          "update": ">=0.9.0"
+          "update": ">=0.19.0"
         }
       },
       "sealers": {
         "repo": "imdotrino/dotrino-sealers",
         "npm": "@dotrino/sealers",
-        "current": "0.14.0",
+        "current": "0.14.1",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.45.0",
           "identity": ">=0.135.0",
           "vault": ">=0.115.0",
           "proxy-client": ">=0.45.3",
-          "update": ">=0.12.1"
+          "update": ">=0.19.0"
         }
       },
       "roadmap": {
         "repo": "imdotrino/dotrino-roadmap",
         "npm": "@dotrino/roadmap",
-        "current": "0.4.104",
+        "current": "0.4.105",
         "protocol": 1,
         "requires": {
           "compat": "0.4.0+"
@@ -532,12 +532,12 @@ export const MANIFESTS = Object.freeze({
       "expenses-agent": {
         "repo": "imdotrino/dotrino-expenses-agent",
         "npm": "@dotrino/expenses-agent",
-        "current": "0.3.0",
+        "current": "0.3.1",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.45.0",
           "vault": ">=0.115.0",
-          "update": ">=0.9.2",
+          "update": ">=0.19.0",
           "vaultd": ">=0.154.0"
         }
       },
@@ -551,17 +551,17 @@ export const MANIFESTS = Object.freeze({
       "update": {
         "repo": "imdotrino/dotrino-update",
         "npm": "@dotrino/update",
-        "current": "0.17.0",
+        "current": "0.19.0",
         "protocol": 1,
         "requires": {}
       },
       "context": {
         "repo": "imdotrino/dotrino-context",
         "npm": "@dotrino/context",
-        "current": "0.1.6",
+        "current": "0.1.7",
         "protocol": 1,
         "requires": {
-          "update": ">=0.12.1"
+          "update": ">=0.19.0"
         }
       },
       "cards": {
