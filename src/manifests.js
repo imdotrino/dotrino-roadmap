@@ -49,11 +49,11 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.21.0",
+        "current": "0.22.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.146.0",
-          "proxy-client": ">=0.70.0",
+          "proxy-client": ">=0.71.0",
           "store": ">=0.12.3",
           "proxy": "1.6.1+",
           "profile": ">=0.22.3"
@@ -61,25 +61,25 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger-android": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.21.0",
+        "current": "0.22.0",
         "protocol": 2,
         "requires": {
           "proxy": "1.1.0+",
-          "native": ">=0.73.0"
+          "native": ">=0.74.0"
         }
       },
       "messenger-ios": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.21.0",
+        "current": "0.22.0",
         "protocol": 2,
         "requires": {
           "proxy": "1.1.0+",
-          "native": ">=0.73.0"
+          "native": ">=0.74.0"
         }
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.73.0",
+        "current": "0.74.0",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.70.0",
+        "current": "0.71.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -217,12 +217,12 @@ export const MANIFESTS = Object.freeze({
       "remote-agent": {
         "repo": "imdotrino/dotrino-remote-agent",
         "npm": "@dotrino/remote-agent",
-        "current": "0.57.0",
+        "current": "0.58.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.145.0",
           "vault": ">=0.129.0",
-          "proxy-client": ">=0.66.0",
+          "proxy-client": ">=0.71.0",
           "vaultd": ">=0.154.0",
           "compat": ">=0.5.0",
           "store": ">=0.13.0"
@@ -255,13 +255,13 @@ export const MANIFESTS = Object.freeze({
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.71.0",
+        "current": "0.72.0",
         "protocol": 2,
         "requires": {
-          "remote-agent": ">=0.55.0",
+          "remote-agent": ">=0.58.0",
           "identity": ">=0.146.1",
           "vault": ">=0.130.2",
-          "proxy-client": ">=0.68.1",
+          "proxy-client": ">=0.71.0",
           "update": ">=0.19.0",
           "vaultd": ">=0.142.0",
           "store": ">=0.13.0"
@@ -1635,6 +1635,12 @@ export const MANIFESTS = Object.freeze({
         ],
         "why": "en Android el camino directo bloqueaba al que llamaba: isOpen/route/sendBinary esperaban al hilo de Bluetooth o a libwebrtc (dc.send, getStats), y los envíos desde el hilo principal congelaban la app mientras negociaba (Messenger al abrir un chat, Terminal al cambiar de consola)",
         "fix": "sube a dotrino-native 0.68.0"
+      },
+      {
+        "product": "messenger-android",
+        "versions": "0.21.0",
+        "why": "mientras llega un archivo rehace la pantalla entera con cada tanto por ciento: el campo de escribir pierde el foco y el teclado, y no se puede escribir",
+        "fix": "sube a la 0.22.0"
       }
     ]
   }
