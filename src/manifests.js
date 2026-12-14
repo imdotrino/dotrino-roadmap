@@ -22,16 +22,16 @@ export const MANIFESTS = Object.freeze({
       "env": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/env",
-        "current": "0.131.0",
+        "current": "0.131.1",
         "protocol": 1,
         "requires": {
-          "vault": ">=0.131.0"
+          "vault": ">=0.131.1"
         }
       },
       "identity": {
         "repo": "imdotrino/dotrino-identity",
         "npm": "@dotrino/identity",
-        "current": "0.146.2",
+        "current": "0.146.3",
         "protocol": 1,
         "requires": {
           "proxy-client": ">=0.20.0"
@@ -79,7 +79,7 @@ export const MANIFESTS = Object.freeze({
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.74.0",
+        "current": "0.74.1",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
@@ -363,7 +363,7 @@ export const MANIFESTS = Object.freeze({
       "store": {
         "repo": "imdotrino/dotrino-store",
         "npm": "@dotrino/store",
-        "current": "0.15.1",
+        "current": "0.15.2",
         "protocol": 1,
         "requires": {
           "identity": ">=0.91.0",
@@ -390,7 +390,7 @@ export const MANIFESTS = Object.freeze({
       "vault": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vault",
-        "current": "0.131.0",
+        "current": "0.131.1",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.105.0",
@@ -400,18 +400,18 @@ export const MANIFESTS = Object.freeze({
           "compat": ">=0.5.0",
           "roadmap": ">=0.4.104",
           "passmanager": ">=0.19.2",
-          "store": ">=0.13.0"
+          "store": ">=0.15.2"
         }
       },
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.207.0",
+        "current": "0.207.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.146.1",
           "proxy-client": ">=0.62.4",
-          "store": ">=0.15.1",
+          "store": ">=0.15.2",
           "passmanager": ">=0.19.2",
           "compat": ">=0.5.0",
           "opaque": ">=0.1.0",
@@ -1641,6 +1641,39 @@ export const MANIFESTS = Object.freeze({
         "versions": "0.21.0",
         "why": "mientras llega un archivo rehace la pantalla entera con cada tanto por ciento: el campo de escribir pierde el foco y el teclado, y no se puede escribir",
         "fix": "sube a la 0.22.0"
+      },
+      {
+        "product": "vaultd",
+        "versions": [
+          "0.204.0",
+          "0.204.1",
+          "0.204.2",
+          "0.205.0",
+          "0.205.1",
+          "0.206.0",
+          "0.206.1",
+          "0.206.2",
+          "0.206.3",
+          "0.207.0"
+        ],
+        "why": "una página del respaldo de las apps pasa, ya cifrada, del tope de la propia respuesta: con más de 400 KB que bajar la bóveda contesta «reply too big» y no se sincroniza nada (Cancionero con 350 canciones, 2026-12-14)",
+        "fix": "sube a vaultd 0.207.1 (se actualiza sola)"
+      },
+      {
+        "product": "vault",
+        "versions": [
+          "0.127.0",
+          "0.127.1",
+          "0.127.2",
+          "0.128.0",
+          "0.128.1",
+          "0.130.0",
+          "0.130.1",
+          "0.130.2",
+          "0.131.0"
+        ],
+        "why": "una página del respaldo de las apps pasa, ya cifrada, del tope de la propia respuesta: con más de 400 KB que bajar la bóveda contesta «reply too big» y no se sincroniza nada (Cancionero con 350 canciones, 2026-12-14)",
+        "fix": "sube a @dotrino/vault 0.131.1"
       }
     ]
   }
