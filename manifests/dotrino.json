@@ -451,7 +451,7 @@
     },
     "passmanager-extension": {
       "repo": "imdotrino/dotrino-passmanager",
-      "current": "0.64.8",
+      "current": "0.64.9",
       "protocol": 1,
       "requires": {
         "identity": ">=0.146.2",
