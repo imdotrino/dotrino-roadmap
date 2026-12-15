@@ -209,7 +209,7 @@
     "remote-agent": {
       "repo": "imdotrino/dotrino-remote-agent",
       "npm": "@dotrino/remote-agent",
-      "current": "0.59.0",
+      "current": "0.60.0",
       "protocol": 1,
       "requires": {
         "identity": ">=0.146.1",
@@ -247,10 +247,10 @@
     "terminal-agent": {
       "repo": "imdotrino/dotrino-terminal",
       "npm": "@dotrino/terminal-agent",
-      "current": "0.72.1",
+      "current": "0.73.0",
       "protocol": 2,
       "requires": {
-        "remote-agent": ">=0.58.0",
+        "remote-agent": ">=0.60.0",
         "identity": ">=0.146.1",
         "vault": ">=0.131.2",
         "proxy-client": ">=0.71.0",
