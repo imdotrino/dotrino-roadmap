@@ -22,10 +22,10 @@ export const MANIFESTS = Object.freeze({
       "env": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/env",
-        "current": "0.131.1",
+        "current": "0.131.2",
         "protocol": 1,
         "requires": {
-          "vault": ">=0.131.1"
+          "vault": ">=0.131.2"
         }
       },
       "identity": {
@@ -217,15 +217,15 @@ export const MANIFESTS = Object.freeze({
       "remote-agent": {
         "repo": "imdotrino/dotrino-remote-agent",
         "npm": "@dotrino/remote-agent",
-        "current": "0.58.0",
+        "current": "0.58.1",
         "protocol": 1,
         "requires": {
-          "identity": ">=0.145.0",
-          "vault": ">=0.129.0",
+          "identity": ">=0.146.1",
+          "vault": ">=0.131.2",
           "proxy-client": ">=0.71.0",
           "vaultd": ">=0.154.0",
           "compat": ">=0.5.0",
-          "store": ">=0.13.0"
+          "store": ">=0.15.2"
         }
       },
       "whatsapp": {
@@ -255,16 +255,16 @@ export const MANIFESTS = Object.freeze({
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.72.0",
+        "current": "0.72.1",
         "protocol": 2,
         "requires": {
           "remote-agent": ">=0.58.0",
           "identity": ">=0.146.1",
-          "vault": ">=0.130.2",
+          "vault": ">=0.131.2",
           "proxy-client": ">=0.71.0",
           "update": ">=0.19.0",
           "vaultd": ">=0.142.0",
-          "store": ">=0.13.0"
+          "store": ">=0.15.2"
         }
       },
       "remote-desktop-agent": {
@@ -390,7 +390,7 @@ export const MANIFESTS = Object.freeze({
       "vault": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vault",
-        "current": "0.131.1",
+        "current": "0.131.2",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.105.0",
@@ -1674,6 +1674,80 @@ export const MANIFESTS = Object.freeze({
         ],
         "why": "una página del respaldo de las apps pasa, ya cifrada, del tope de la propia respuesta: con más de 400 KB que bajar la bóveda contesta «reply too big» y no se sincroniza nada (Cancionero con 350 canciones, 2026-12-14)",
         "fix": "sube a @dotrino/vault 0.131.1"
+      },
+      {
+        "product": "terminal-agent",
+        "versions": [
+          "0.56.3",
+          "0.56.4",
+          "0.56.5",
+          "0.56.6",
+          "0.57.0",
+          "0.58.0",
+          "0.58.1",
+          "0.58.2",
+          "0.58.3",
+          "0.58.4",
+          "0.58.6",
+          "0.59.0",
+          "0.60.0",
+          "0.60.1",
+          "0.60.2",
+          "0.61.0",
+          "0.62.0",
+          "0.63.0",
+          "0.63.1",
+          "0.64.0",
+          "0.64.1",
+          "0.65.0",
+          "0.66.0",
+          "0.67.0",
+          "0.67.1",
+          "0.67.2",
+          "0.67.3",
+          "0.67.5",
+          "0.68.0",
+          "0.69.0",
+          "0.70.0",
+          "0.71.0",
+          "0.72.0"
+        ],
+        "why": "desde el 2026-12-15 la bóveda no acepta peticiones en claro, y los ganchos de actualización no pasaban el acta del enlace (no-vault-key): el aviso de actualización falla al arrancar y, con @dotrino/vault < 0.131.2, la espera que queda armada tumba el proceso a los 30 s con todas sus consolas",
+        "fix": "sube a @dotrino/terminal-agent 0.72.1"
+      },
+      {
+        "product": "remote-agent",
+        "versions": [
+          "0.40.0",
+          "0.40.1",
+          "0.40.2",
+          "0.40.3",
+          "0.41.0",
+          "0.41.1",
+          "0.41.2",
+          "0.42.0",
+          "0.43.0",
+          "0.43.1",
+          "0.44.0",
+          "0.45.0",
+          "0.46.0",
+          "0.47.0",
+          "0.48.0",
+          "0.49.0",
+          "0.50.0",
+          "0.51.0",
+          "0.51.1",
+          "0.52.0",
+          "0.53.0",
+          "0.53.1",
+          "0.54.0",
+          "0.55.0",
+          "0.56.0",
+          "0.57.0",
+          "0.58.0"
+        ],
+        "why": "desde el 2026-12-15 la bóveda no acepta peticiones en claro, y los ganchos de actualización no pasaban el acta del enlace (no-vault-key): el aviso de actualización falla al arrancar y, con @dotrino/vault < 0.131.2, la espera que queda armada tumba el proceso a los 30 s con todas sus consolas",
+        "fix": "sube a @dotrino/remote-agent 0.58.1 (con @dotrino/vault 0.131.2)"
       }
     ]
   }
