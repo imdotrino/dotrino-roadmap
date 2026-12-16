@@ -390,7 +390,7 @@ export const MANIFESTS = Object.freeze({
       "vault": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vault",
-        "current": "0.131.2",
+        "current": "0.131.3",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.105.0",
@@ -406,7 +406,7 @@ export const MANIFESTS = Object.freeze({
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.207.2",
+        "current": "0.207.4",
         "protocol": 1,
         "requires": {
           "identity": ">=0.146.1",
