@@ -49,11 +49,11 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.24.0",
+        "current": "0.25.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.146.0",
-          "proxy-client": ">=0.74.0",
+          "proxy-client": ">=0.75.0",
           "store": ">=0.12.3",
           "proxy": "1.6.1+",
           "profile": ">=0.22.3"
@@ -61,7 +61,7 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger-android": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.24.0",
+        "current": "0.25.0",
         "protocol": 2,
         "requires": {
           "proxy": "1.1.0+",
@@ -79,7 +79,7 @@ export const MANIFESTS = Object.freeze({
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.74.1",
+        "current": "0.77.0",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.74.0",
+        "current": "0.75.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -217,12 +217,12 @@ export const MANIFESTS = Object.freeze({
       "remote-agent": {
         "repo": "imdotrino/dotrino-remote-agent",
         "npm": "@dotrino/remote-agent",
-        "current": "0.61.0",
+        "current": "0.63.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.146.1",
           "vault": ">=0.131.2",
-          "proxy-client": ">=0.72.0",
+          "proxy-client": ">=0.75.0",
           "vaultd": ">=0.154.0",
           "compat": ">=0.5.0",
           "store": ">=0.15.2"
@@ -255,13 +255,13 @@ export const MANIFESTS = Object.freeze({
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.74.1",
+        "current": "0.75.0",
         "protocol": 2,
         "requires": {
-          "remote-agent": ">=0.61.0",
+          "remote-agent": ">=0.63.0",
           "identity": ">=0.146.1",
           "vault": ">=0.131.2",
-          "proxy-client": ">=0.73.0",
+          "proxy-client": ">=0.75.0",
           "update": ">=0.19.0",
           "vaultd": ">=0.142.0",
           "store": ">=0.15.2"
