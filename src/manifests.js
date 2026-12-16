@@ -584,7 +584,7 @@ export const MANIFESTS = Object.freeze({
       },
       "tiktok-live": {
         "repo": "imdotrino/dotrino-tiktok-live",
-        "current": "0.1.0",
+        "current": "0.2.0",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.65.1",
