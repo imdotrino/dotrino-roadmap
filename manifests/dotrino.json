@@ -415,7 +415,7 @@
     "verifier": {
       "repo": "imdotrino/dotrino-verifier",
       "npm": "@dotrino/verifier",
-      "current": "0.3.2",
+      "current": "0.4.0",
       "protocol": 1,
       "requires": {
         "identity": "0.87.0+"
@@ -573,6 +573,28 @@
       "current": "0.1.1",
       "protocol": 1,
       "requires": {}
+    },
+    "tiktok-live": {
+      "repo": "imdotrino/dotrino-tiktok-live",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "remote-agent": ">=0.65.1",
+        "identity": ">=0.146.1",
+        "proxy-client": ">=0.76.0",
+        "reputation": ">=0.13.0",
+        "verifier": ">=0.4.0",
+        "vault": ">=0.131.2"
+      }
+    },
+    "reputation": {
+      "repo": "imdotrino/dotrino-reputation",
+      "npm": "@dotrino/reputation",
+      "current": "0.13.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.109.0"
+      }
     }
   },
   "broken": [
