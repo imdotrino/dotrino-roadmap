@@ -79,7 +79,7 @@ export const MANIFESTS = Object.freeze({
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.79.0",
+        "current": "0.78.0",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.78.0",
+        "current": "0.79.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -581,6 +581,16 @@ export const MANIFESTS = Object.freeze({
         "current": "0.1.1",
         "protocol": 1,
         "requires": {}
+      },
+      "node": {
+        "repo": "imdotrino/dotrino-node",
+        "current": "0.1.0",
+        "protocol": 1,
+        "requires": {
+          "proxy-client": ">=0.79.0",
+          "vault": ">=0.131.7",
+          "compat": ">=0.5.1"
+        }
       },
       "tiktok-live": {
         "repo": "imdotrino/dotrino-tiktok-live",
