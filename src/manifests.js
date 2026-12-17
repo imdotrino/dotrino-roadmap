@@ -584,7 +584,7 @@ export const MANIFESTS = Object.freeze({
       },
       "node": {
         "repo": "imdotrino/dotrino-node",
-        "current": "0.3.0",
+        "current": "0.3.1",
         "protocol": 1,
         "requires": {
           "proxy-client": ">=0.80.1",
