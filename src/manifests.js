@@ -603,6 +603,21 @@ export const MANIFESTS = Object.freeze({
         "requires": {
           "identity": ">=0.109.0"
         }
+      },
+      "names": {
+        "repo": "imdotrino/dotrino-names",
+        "npm": null,
+        "current": "0.2.1",
+        "protocol": 1,
+        "requires": {
+          "identity": ">=0.146.1",
+          "remote-agent": ">=0.66.0",
+          "vault": ">=0.131.7",
+          "proxy-client": ">=0.62.4",
+          "pay": ">=0.1.0",
+          "verifier": ">=0.3.0",
+          "update": ">=0.12.1"
+        }
       }
     },
     "broken": [
