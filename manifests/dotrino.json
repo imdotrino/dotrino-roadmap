@@ -41,7 +41,7 @@
     },
     "messenger": {
       "repo": "imdotrino/dotrino-messenger",
-      "current": "0.29.0",
+      "current": "0.30.0",
       "protocol": 2,
       "requires": {
         "identity": ">=0.146.0",
@@ -209,7 +209,7 @@
     "remote-agent": {
       "repo": "imdotrino/dotrino-remote-agent",
       "npm": "@dotrino/remote-agent",
-      "current": "0.67.0",
+      "current": "0.68.0",
       "protocol": 1,
       "requires": {
         "identity": ">=0.146.1",
