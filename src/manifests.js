@@ -49,7 +49,7 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.29.0",
+        "current": "0.31.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.146.0",
@@ -79,7 +79,7 @@ export const MANIFESTS = Object.freeze({
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.79.0",
+        "current": "0.79.1",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.82.0",
+        "current": "0.82.2",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -217,7 +217,7 @@ export const MANIFESTS = Object.freeze({
       "remote-agent": {
         "repo": "imdotrino/dotrino-remote-agent",
         "npm": "@dotrino/remote-agent",
-        "current": "0.67.0",
+        "current": "0.68.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.146.1",
@@ -255,10 +255,10 @@ export const MANIFESTS = Object.freeze({
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.77.0",
+        "current": "0.78.0",
         "protocol": 2,
         "requires": {
-          "remote-agent": ">=0.64.0",
+          "remote-agent": ">=0.68.0",
           "identity": ">=0.146.1",
           "vault": ">=0.131.2",
           "proxy-client": ">=0.76.0",
@@ -380,7 +380,7 @@ export const MANIFESTS = Object.freeze({
       "topbar": {
         "repo": "imdotrino/dotrino-topbar",
         "npm": "@dotrino/topbar",
-        "current": "0.20.0",
+        "current": "0.20.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.96.1",
@@ -459,7 +459,7 @@ export const MANIFESTS = Object.freeze({
       },
       "passmanager-extension": {
         "repo": "imdotrino/dotrino-passmanager",
-        "current": "0.64.9",
+        "current": "0.64.12",
         "protocol": 1,
         "requires": {
           "identity": ">=0.146.2",
@@ -584,10 +584,10 @@ export const MANIFESTS = Object.freeze({
       },
       "node": {
         "repo": "imdotrino/dotrino-node",
-        "current": "0.4.0",
+        "current": "0.4.2",
         "protocol": 1,
         "requires": {
-          "proxy-client": ">=0.81.1",
+          "proxy-client": ">=0.82.2",
           "vault": ">=0.131.7",
           "compat": ">=0.5.1"
         }
@@ -631,6 +631,30 @@ export const MANIFESTS = Object.freeze({
       }
     },
     "broken": [
+      {
+        "product": "node",
+        "versions": "0.4.0",
+        "why": "manda su firma de cuenta por el canal directo, y con el acta pesa más de 64 KiB: no llega y ninguna app usa el nodo",
+        "fix": "sube a @dotrino/node 0.4.2"
+      },
+      {
+        "product": "node",
+        "versions": "0.4.1",
+        "why": "salió con proxy-client 0.82.1: su firma va a la app dotrino-node y el proxio no se la da a la app que la pidió; ninguna app usa el nodo",
+        "fix": "sube a @dotrino/node 0.4.2"
+      },
+      {
+        "product": "proxy-client",
+        "versions": "0.82.0",
+        "why": "las partes de un envío que llegan unas por el canal directo y otras por el proxio no se rearman (lo dirigido al token no traía la llave del remitente) y pedir las que faltan da no-sender",
+        "fix": "sube a @dotrino/proxy-client 0.82.2"
+      },
+      {
+        "product": "proxy-client",
+        "versions": "0.82.1",
+        "why": "las partes de un envío que llegan unas por el canal directo y otras por el proxio no se rearman, y un nodo con esta versión manda su firma a otra app: no llega",
+        "fix": "sube a @dotrino/proxy-client 0.82.2"
+      },
       {
         "product": "store",
         "versions": "0.15.0",
