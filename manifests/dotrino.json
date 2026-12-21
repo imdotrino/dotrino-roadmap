@@ -41,7 +41,7 @@
     },
     "messenger": {
       "repo": "imdotrino/dotrino-messenger",
-      "current": "0.30.1",
+      "current": "0.31.0",
       "protocol": 2,
       "requires": {
         "identity": ">=0.146.0",
