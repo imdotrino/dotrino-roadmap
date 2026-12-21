@@ -247,10 +247,10 @@
     "terminal-agent": {
       "repo": "imdotrino/dotrino-terminal",
       "npm": "@dotrino/terminal-agent",
-      "current": "0.77.0",
+      "current": "0.78.0",
       "protocol": 2,
       "requires": {
-        "remote-agent": ">=0.64.0",
+        "remote-agent": ">=0.68.0",
         "identity": ">=0.146.1",
         "vault": ">=0.131.2",
         "proxy-client": ">=0.76.0",
