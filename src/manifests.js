@@ -194,7 +194,7 @@ export const MANIFESTS = Object.freeze({
       },
       "proxy": {
         "repo": "imdotrino/dotrino-proxy",
-        "current": "1.16.3",
+        "current": "1.16.4",
         "protocol": 3,
         "requires": {
           "vault": ">=0.131.7",
@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.82.2",
+        "current": "0.82.4",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -230,7 +230,7 @@ export const MANIFESTS = Object.freeze({
       },
       "whatsapp": {
         "repo": "imdotrino/dotrino-whatsapp",
-        "current": "0.1.1",
+        "current": "0.1.2",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.56.0",
@@ -328,7 +328,7 @@ export const MANIFESTS = Object.freeze({
       "content": {
         "repo": "imdotrino/dotrino-content",
         "npm": "@dotrino/content",
-        "current": "0.8.2",
+        "current": "0.8.3",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.45.0",
@@ -341,7 +341,7 @@ export const MANIFESTS = Object.freeze({
       "sealers": {
         "repo": "imdotrino/dotrino-sealers",
         "npm": "@dotrino/sealers",
-        "current": "0.14.2",
+        "current": "0.14.3",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.45.0",
@@ -406,11 +406,11 @@ export const MANIFESTS = Object.freeze({
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.207.4",
+        "current": "0.207.5",
         "protocol": 1,
         "requires": {
           "identity": ">=0.146.1",
-          "proxy-client": ">=0.62.4",
+          "proxy-client": ">=0.82.4",
           "store": ">=0.15.2",
           "passmanager": ">=0.19.2",
           "compat": ">=0.5.0",
@@ -491,7 +491,7 @@ export const MANIFESTS = Object.freeze({
       },
       "social-bot": {
         "repo": "imdotrino/dotrino-social-bot",
-        "current": "0.5.2",
+        "current": "0.5.3",
         "protocol": 1,
         "requires": {
           "vault": ">=0.131.7",
@@ -504,7 +504,7 @@ export const MANIFESTS = Object.freeze({
       "accounts": {
         "repo": "imdotrino/dotrino-accounts",
         "npm": null,
-        "current": "0.8.2",
+        "current": "0.8.3",
         "protocol": 1,
         "requires": {
           "identity": ">=0.146.1",
@@ -532,7 +532,7 @@ export const MANIFESTS = Object.freeze({
       "expenses-agent": {
         "repo": "imdotrino/dotrino-expenses-agent",
         "npm": "@dotrino/expenses-agent",
-        "current": "0.3.3",
+        "current": "0.3.4",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.66.0",
@@ -584,17 +584,17 @@ export const MANIFESTS = Object.freeze({
       },
       "node": {
         "repo": "imdotrino/dotrino-node",
-        "current": "0.4.2",
+        "current": "0.4.4",
         "protocol": 1,
         "requires": {
-          "proxy-client": ">=0.82.2",
+          "proxy-client": ">=0.82.4",
           "vault": ">=0.131.7",
           "compat": ">=0.5.1"
         }
       },
       "tiktok-live": {
         "repo": "imdotrino/dotrino-tiktok-live",
-        "current": "0.2.1",
+        "current": "0.2.2",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.65.1",
@@ -617,7 +617,7 @@ export const MANIFESTS = Object.freeze({
       "names": {
         "repo": "imdotrino/dotrino-names",
         "npm": null,
-        "current": "0.2.2",
+        "current": "0.2.3",
         "protocol": 1,
         "requires": {
           "identity": ">=0.146.1",
