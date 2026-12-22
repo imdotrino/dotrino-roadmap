@@ -620,6 +620,18 @@
         "verifier": ">=0.3.0",
         "update": ">=0.12.1"
       }
+    },
+    "mcp": {
+      "repo": "imdotrino/dotrino-mcp",
+      "npm": "@dotrino/mcp",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "tunnel": ">=0.5.7",
+        "remote-agent": ">=0.30.0",
+        "vault": ">=0.115.0",
+        "update": ">=0.19.0"
+      }
     }
   },
   "broken": [
