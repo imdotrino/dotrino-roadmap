@@ -320,12 +320,12 @@
     "content": {
       "repo": "imdotrino/dotrino-content",
       "npm": "@dotrino/content",
-      "current": "0.8.3",
+      "current": "0.8.4",
       "protocol": 1,
       "requires": {
-        "remote-agent": ">=0.45.0",
-        "identity": ">=0.126.2",
-        "vault": ">=0.115.0",
+        "remote-agent": ">=0.69.0",
+        "identity": ">=0.146.4",
+        "vault": ">=0.131.7",
         "proxy-client": ">=0.42.1",
         "update": ">=0.19.0"
       }
