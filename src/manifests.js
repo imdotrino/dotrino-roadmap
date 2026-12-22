@@ -230,12 +230,12 @@ export const MANIFESTS = Object.freeze({
       },
       "whatsapp": {
         "repo": "imdotrino/dotrino-whatsapp",
-        "current": "0.1.2",
+        "current": "0.1.3",
         "protocol": 1,
         "requires": {
-          "remote-agent": ">=0.56.0",
+          "remote-agent": ">=0.69.0",
           "messenger": ">=0.19.0",
-          "vault": ">=0.129.0"
+          "vault": ">=0.131.7"
         }
       },
       "tunnel": {
@@ -270,13 +270,13 @@ export const MANIFESTS = Object.freeze({
       "remote-desktop-agent": {
         "repo": "imdotrino/dotrino-remote-desktop",
         "npm": "@dotrino/remote-desktop-agent",
-        "current": "0.11.1",
+        "current": "0.11.2",
         "protocol": 1,
         "requires": {
-          "remote-agent": ">=0.45.0",
+          "remote-agent": ">=0.69.0",
           "proxy-client": ">=0.49.0",
-          "identity": ">=0.139.0",
-          "vault": ">=0.115.0",
+          "identity": ">=0.146.4",
+          "vault": ">=0.131.7",
           "update": ">=0.19.0"
         }
       },
@@ -341,12 +341,12 @@ export const MANIFESTS = Object.freeze({
       "sealers": {
         "repo": "imdotrino/dotrino-sealers",
         "npm": "@dotrino/sealers",
-        "current": "0.14.3",
+        "current": "0.14.4",
         "protocol": 1,
         "requires": {
-          "remote-agent": ">=0.45.0",
-          "identity": ">=0.135.0",
-          "vault": ">=0.115.0",
+          "remote-agent": ">=0.69.0",
+          "identity": ">=0.146.4",
+          "vault": ">=0.131.7",
           "proxy-client": ">=0.45.3",
           "update": ">=0.19.0"
         }
