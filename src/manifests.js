@@ -194,7 +194,7 @@ export const MANIFESTS = Object.freeze({
       },
       "proxy": {
         "repo": "imdotrino/dotrino-proxy",
-        "current": "1.16.4",
+        "current": "1.17.0",
         "protocol": 3,
         "requires": {
           "vault": ">=0.131.7",
@@ -207,7 +207,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.82.4",
+        "current": "0.83.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -584,10 +584,10 @@ export const MANIFESTS = Object.freeze({
       },
       "node": {
         "repo": "imdotrino/dotrino-node",
-        "current": "0.4.4",
+        "current": "0.4.5",
         "protocol": 1,
         "requires": {
-          "proxy-client": ">=0.82.4",
+          "proxy-client": ">=0.83.0",
           "vault": ">=0.131.7",
           "compat": ">=0.5.1"
         }
@@ -627,6 +627,18 @@ export const MANIFESTS = Object.freeze({
           "pay": ">=0.1.0",
           "verifier": ">=0.3.0",
           "update": ">=0.12.1"
+        }
+      },
+      "mcp": {
+        "repo": "imdotrino/dotrino-mcp",
+        "npm": "@dotrino/mcp",
+        "current": "0.1.0",
+        "protocol": 1,
+        "requires": {
+          "tunnel": ">=0.5.7",
+          "remote-agent": ">=0.30.0",
+          "vault": ">=0.115.0",
+          "update": ">=0.19.0"
         }
       }
     },
