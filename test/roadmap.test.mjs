@@ -42,17 +42,23 @@ test('la librería no toca el disco: los manifiestos van dentro del código', as
   }
 })
 
-test('el módulo generado y los JSON no se han separado', async () => {
+/**
+ * LA PRUEBA REGENERA Y COMPARA, no exige que alguien se acuerde: `npm test` corre antes el
+ * generador. Lo que se comprueba es que el módulo que sale dice lo mismo que el
+ * JSON, y que el que se importa es ese.
+ */
+test('el módulo regenerado dice lo mismo que los JSON, y es el que se importa', async () => {
   const fs = await import('node:fs')
-  const { fileURLToPath } = await import('node:url')
-  const dir = fileURLToPath(new URL('../manifests/', import.meta.url))
-  const enDisco = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort()
-  assert.deepEqual(manifestNames(), enDisco,
-    'edita el JSON y regenera:  node scripts/build-manifests.mjs')
-  for (const n of enDisco) {
-    assert.deepEqual(loadManifest(n), JSON.parse(fs.readFileSync(dir + n + '.json', 'utf8')),
-      `${n}: el módulo generado no coincide con su JSON — regenera`)
-  }
+  const { renderManifests } = await import('../scripts/build-manifests.mjs')
+  const text = renderManifests()
+  const { MANIFESTS } = await import('data:text/javascript,' + encodeURIComponent(text))
+  const dir = new URL('../manifests/', import.meta.url)
+  const onDisk = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort()
+  assert.deepEqual(manifestNames(), onDisk)
+  for (const n of onDisk) assert.deepEqual(MANIFESTS[n], JSON.parse(fs.readFileSync(new URL(n + '.json', dir), 'utf8')))
+  // `ok` y no `equal`: la diferencia de dos textos de 3000 líneas tapa el mensaje.
+  assert.ok(fs.readFileSync(new URL('../src/manifests.js', import.meta.url), 'utf8') === text,
+    'src/manifests.js es viejo: corre las pruebas con «npm test», que lo regenera')
 })
 
 /**

@@ -11,23 +11,29 @@
  * del disco no sirve para eso**. El JSON sigue siendo la fuente que se edita; esto lo
  * convierte en un módulo, y un test comprueba que no se separen.
  *
+ * NADIE TIENE QUE ACORDARSE de correrlo: `npm test` lo corre antes de probar. Va dentro de
+ * `test` y no en `pretest` ni `prepare` porque el `.npmrc` lleva `ignore-scripts=true` y esos
+ * dos no corren nunca. Antes, quien editaba el JSON y no regeneraba dejaba `main` en rojo.
+ *
  *   node scripts/build-manifests.mjs
  */
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
-import { dirname, join } from 'node:path'
+import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dir = join(root, 'manifests')
-const names = readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
 
-const entries = names.map((f) => {
-  const name = f.slice(0, -5)
-  const data = JSON.parse(readFileSync(join(dir, f), 'utf8'))
-  return `  ${JSON.stringify(name)}: ${JSON.stringify(data, null, 2).split('\n').join('\n  ')}`
-})
+/** Los nombres de los manifiestos que hay en `manifests/`. @returns {string[]} */
+export const manifestFiles = () => readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort()
 
-const output = `/**
+/** El texto de `src/manifests.js` según los JSON de ahora. No escribe nada. @returns {string} */
+export function renderManifests () {
+  const entries = manifestFiles().map((name) => {
+    const data = JSON.parse(readFileSync(join(dir, name + '.json'), 'utf8'))
+    return `  ${JSON.stringify(name)}: ${JSON.stringify(data, null, 2).split('\n').join('\n  ')}`
+  })
+  return `/**
  * GENERADO — no se edita a mano. La fuente son los JSON de \`manifests/\`.
  * Regenerar:  node scripts/build-manifests.mjs
  *
@@ -38,5 +44,10 @@ export const MANIFESTS = Object.freeze({
 ${entries.join(',\n')}
 })
 `
-writeFileSync(join(root, 'src', 'manifests.js'), output)
-console.log(`src/manifests.js — ${names.length} manifest(s): ${names.map((n) => n.slice(0, -5)).join(', ')}`)
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const names = manifestFiles()
+  writeFileSync(join(root, 'src', 'manifests.js'), renderManifests())
+  console.log(`src/manifests.js — ${names.length} manifest(s): ${names.join(', ')}`)
+}

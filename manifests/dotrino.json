@@ -1,7 +1,7 @@
 {
   "manifest": "dotrino",
-  "seq": 51,
-  "issued": "2026-11-08T20:55:05.000Z",
+  "seq": 52,
+  "issued": "2026-12-23T13:20:53.329Z",
   "note": "Registro comun de compatibilidad del ecosistema. Se edita a mano en este repo y se consulta con @dotrino/roadmap. Rangos: ver @dotrino/compat/ranges (x.y.z, >= > <= <, «a - b», «*», o una lista que es un O).",
   "products": {
     "compat": {
@@ -14,10 +14,10 @@
     "env": {
       "repo": "imdotrino/dotrino-vault",
       "npm": "@dotrino/env",
-      "current": "0.131.2",
+      "current": "0.131.1",
       "protocol": 1,
       "requires": {
-        "vault": ">=0.131.2"
+        "vault": ">=0.131.1"
       }
     },
     "identity": {
@@ -26,7 +26,7 @@
       "current": "0.146.4",
       "protocol": 1,
       "requires": {
-        "proxy-client": ">=0.20.0"
+        "proxy-client": ">=0.52.0"
       }
     },
     "lobby": {
@@ -36,7 +36,8 @@
       "protocol": 2,
       "requires": {
         "proxy-client": ">=0.22.0",
-        "identity": ">=0.53.0"
+        "identity": ">=0.53.0",
+        "reputation": ">=0.5.0"
       }
     },
     "messenger": {
@@ -46,9 +47,18 @@
       "requires": {
         "identity": ">=0.146.0",
         "proxy-client": ">=0.77.0",
-        "store": ">=0.12.3",
+        "store": ">=0.15.1",
         "proxy": "1.6.1+",
-        "profile": ">=0.22.4"
+        "profile": ">=0.22.4",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "reputation": ">=0.7.0",
+        "theme": ">=0.1.0",
+        "compat": ">=0.1.0",
+        "notifications": ">=0.8.0",
+        "qr": ">=0.1.0",
+        "topbar": ">=0.20.0",
+        "tutorial": ">=0.1.1"
       }
     },
     "messenger-android": {
@@ -56,8 +66,8 @@
       "current": "0.25.0",
       "protocol": 2,
       "requires": {
-        "proxy": "1.1.0+",
-        "native": ">=0.78.0"
+        "proxy": "1.6.0+",
+        "native": ">=0.77.0"
       }
     },
     "messenger-ios": {
@@ -65,8 +75,8 @@
       "current": "0.22.0",
       "protocol": 2,
       "requires": {
-        "proxy": "1.1.0+",
-        "native": ">=0.78.0"
+        "proxy": "1.6.0+",
+        "native": ">=0.74.0"
       }
     },
     "native": {
@@ -94,7 +104,11 @@
         "proxy-client": ">=0.54.0",
         "proxy": "1.6.1+",
         "identity": ">=0.143.1",
-        "store": ">=0.12.3"
+        "store": ">=0.12.3",
+        "compat": ">=0.1.0",
+        "support": ">=0.9.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0"
       }
     },
     "notes": {
@@ -104,7 +118,12 @@
       "requires": {
         "identity": ">=0.138.0",
         "store": ">=0.14.3",
-        "topbar": ">=0.17.3"
+        "topbar": ">=0.17.3",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "compat": ">=0.1.0"
       }
     },
     "songbook": {
@@ -115,7 +134,13 @@
         "identity": ">=0.144.1",
         "proxy-client": ">=0.56.0",
         "store": ">=0.14.3",
-        "topbar": ">=0.19.2"
+        "topbar": ">=0.19.2",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "compat": ">=0.1.0",
+        "qr": ">=0.1.0"
       }
     },
     "songbook-extension": {
@@ -181,7 +206,8 @@
       "protocol": 1,
       "requires": {
         "identity": ">=0.33.0",
-        "proxy-client": ">=0.44.0"
+        "proxy-client": ">=0.44.0",
+        "qr": ">=0.1.0"
       }
     },
     "proxy": {
@@ -217,7 +243,9 @@
         "proxy-client": ">=0.76.0",
         "vaultd": ">=0.154.0",
         "compat": ">=0.5.0",
-        "store": ">=0.15.2"
+        "store": ">=0.15.2",
+        "update": ">=0.9.4",
+        "webrtc": ">=0.1.0"
       }
     },
     "whatsapp": {
@@ -227,7 +255,12 @@
       "requires": {
         "remote-agent": ">=0.69.0",
         "messenger": ">=0.19.0",
-        "vault": ">=0.131.7"
+        "vault": ">=0.131.7",
+        "ai": ">=0.1.0",
+        "env": ">=0.123.6",
+        "identity": ">=0.146.4",
+        "proxy-client": ">=0.76.0",
+        "update": ">=0.6.0"
       }
     },
     "tunnel": {
@@ -250,13 +283,14 @@
       "current": "0.80.0",
       "protocol": 2,
       "requires": {
-        "remote-agent": ">=0.69.0",
+        "remote-agent": ">=0.70.0",
         "identity": ">=0.146.4",
         "vault": ">=0.131.2",
         "proxy-client": ">=0.76.0",
         "update": ">=0.19.0",
         "vaultd": ">=0.142.0",
-        "store": ">=0.15.2"
+        "store": ">=0.15.2",
+        "webrtc": ">=0.1.0"
       }
     },
     "remote-desktop-agent": {
@@ -266,10 +300,11 @@
       "protocol": 1,
       "requires": {
         "remote-agent": ">=0.69.0",
-        "proxy-client": ">=0.49.0",
+        "proxy-client": ">=0.76.0",
         "identity": ">=0.146.4",
         "vault": ">=0.131.7",
-        "update": ">=0.19.0"
+        "update": ">=0.19.0",
+        "webrtc": ">=0.1.0"
       }
     },
     "remote-desktop-desktop": {
@@ -314,7 +349,8 @@
         "remote-agent": ">=0.24.0",
         "identity": ">=0.126.2",
         "vault": ">=0.87.0",
-        "proxy-client": ">=0.42.1"
+        "proxy-client": ">=0.42.1",
+        "update": ">=0.4.0"
       }
     },
     "content": {
@@ -326,8 +362,9 @@
         "remote-agent": ">=0.69.0",
         "identity": ">=0.146.4",
         "vault": ">=0.131.7",
-        "proxy-client": ">=0.42.1",
-        "update": ">=0.19.0"
+        "proxy-client": ">=0.76.0",
+        "update": ">=0.19.0",
+        "webrtc": ">=0.1.0"
       }
     },
     "sealers": {
@@ -339,17 +376,19 @@
         "remote-agent": ">=0.69.0",
         "identity": ">=0.146.4",
         "vault": ">=0.131.7",
-        "proxy-client": ">=0.45.3",
-        "update": ">=0.19.0"
+        "proxy-client": ">=0.76.0",
+        "update": ">=0.19.0",
+        "webrtc": ">=0.1.0"
       }
     },
     "roadmap": {
       "repo": "imdotrino/dotrino-roadmap",
       "npm": "@dotrino/roadmap",
-      "current": "0.4.105",
+      "current": "0.4.106",
       "protocol": 1,
       "requires": {
-        "compat": "0.4.0+"
+        "compat": "0.4.0+",
+        "update": ">=0.1.1"
       }
     },
     "store": {
@@ -376,7 +415,9 @@
       "protocol": 1,
       "requires": {
         "identity": ">=0.96.1",
-        "theme": ">=0.1.0"
+        "theme": ">=0.1.0",
+        "nav": ">=0.2.1",
+        "support": ">=0.4.1"
       }
     },
     "vault": {
@@ -392,7 +433,8 @@
         "compat": ">=0.5.0",
         "roadmap": ">=0.4.104",
         "passmanager": ">=0.19.2",
-        "store": ">=0.15.2"
+        "store": ">=0.15.2",
+        "update": ">=0.1.1"
       }
     },
     "vaultd": {
@@ -409,7 +451,8 @@
         "opaque": ">=0.1.0",
         "roadmap": ">=0.4.104",
         "remote-agent": ">=0.24.0",
-        "update": ">=0.14.0"
+        "update": ">=0.14.0",
+        "webrtc": ">=0.1.0"
       }
     },
     "verifier": {
@@ -488,9 +531,11 @@
       "requires": {
         "vault": ">=0.131.7",
         "identity": ">=0.146.1",
-        "proxy-client": ">=0.62.4",
+        "proxy-client": ">=0.76.0",
         "remote-agent": ">=0.66.0",
-        "update": ">=0.12.1"
+        "update": ">=0.12.1",
+        "content-client": ">=0.1.0",
+        "geo": ">=0.2.0"
       }
     },
     "accounts": {
@@ -504,7 +549,8 @@
         "vault": ">=0.131.7",
         "pay": ">=0.2.0",
         "vaultd": ">=0.168.0",
-        "update": ">=0.9.2"
+        "update": ">=0.9.2",
+        "proxy-client": ">=0.76.0"
       }
     },
     "ai": {
@@ -530,7 +576,9 @@
         "remote-agent": ">=0.66.0",
         "vault": ">=0.131.7",
         "update": ">=0.19.0",
-        "vaultd": ">=0.154.0"
+        "vaultd": ">=0.154.0",
+        "identity": ">=0.146.1",
+        "proxy-client": ">=0.76.0"
       }
     },
     "pay": {
@@ -564,7 +612,12 @@
         "identity": ">=0.140.1",
         "store": ">=0.14.3",
         "topbar": ">=0.17.3",
-        "cards-engine": ">=0.1.0"
+        "cards-engine": ">=0.1.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "compat": ">=0.1.0"
       }
     },
     "cards-engine": {
@@ -581,7 +634,10 @@
       "requires": {
         "proxy-client": ">=0.83.0",
         "vault": ">=0.131.7",
-        "compat": ">=0.5.1"
+        "compat": ">=0.5.1",
+        "identity": ">=0.84.0",
+        "update": ">=0.6.0",
+        "webrtc": ">=0.1.0"
       }
     },
     "tiktok-live": {
@@ -594,7 +650,9 @@
         "proxy-client": ">=0.76.0",
         "reputation": ">=0.13.0",
         "verifier": ">=0.4.0",
-        "vault": ">=0.131.2"
+        "vault": ">=0.131.2",
+        "update": ">=0.6.0",
+        "webrtc": ">=0.1.0"
       }
     },
     "reputation": {
@@ -615,7 +673,7 @@
         "identity": ">=0.146.1",
         "remote-agent": ">=0.66.0",
         "vault": ">=0.131.7",
-        "proxy-client": ">=0.62.4",
+        "proxy-client": ">=0.76.0",
         "pay": ">=0.1.0",
         "verifier": ">=0.3.0",
         "update": ">=0.12.1"
@@ -631,6 +689,631 @@
         "remote-agent": ">=0.30.0",
         "vault": ">=0.115.0",
         "update": ">=0.19.0"
+      }
+    },
+    "content-client": {
+      "repo": "imdotrino/dotrino-content",
+      "npm": "@dotrino/content-client",
+      "current": "0.4.1",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.120.0",
+        "remote-agent": ">=0.22.0"
+      }
+    },
+    "geo": {
+      "repo": "imdotrino/dotrino-geo",
+      "npm": "@dotrino/geo",
+      "current": "0.10.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.76.0"
+      }
+    },
+    "inspector": {
+      "repo": "imdotrino/dotrino-inspector",
+      "npm": "@dotrino/inspector",
+      "current": "0.2.5",
+      "protocol": 1,
+      "requires": {
+        "update": ">=0.1.1"
+      }
+    },
+    "install": {
+      "repo": "imdotrino/dotrino-install",
+      "npm": "@dotrino/install",
+      "current": "0.3.5",
+      "protocol": 1,
+      "requires": {}
+    },
+    "models": {
+      "repo": "imdotrino/dotrino-models",
+      "npm": "@dotrino/models",
+      "current": "0.1.3",
+      "protocol": 1,
+      "requires": {
+        "compat": ">=0.1.0",
+        "update": ">=0.1.1"
+      }
+    },
+    "nav": {
+      "repo": "imdotrino/dotrino-nav",
+      "npm": "@dotrino/nav",
+      "current": "0.3.4",
+      "protocol": 1,
+      "requires": {}
+    },
+    "prerender": {
+      "repo": "imdotrino/dotrino-prerender",
+      "npm": "@dotrino/prerender",
+      "current": "0.1.1",
+      "protocol": 1,
+      "requires": {}
+    },
+    "qr": {
+      "repo": "imdotrino/dotrino-qr",
+      "npm": "@dotrino/qr",
+      "current": "0.3.3",
+      "protocol": 1,
+      "requires": {}
+    },
+    "share": {
+      "repo": "imdotrino/dotrino-share",
+      "npm": "@dotrino/share",
+      "current": "0.3.2",
+      "protocol": 1,
+      "requires": {
+        "qr": ">=0.1.0"
+      }
+    },
+    "support": {
+      "repo": "imdotrino/dotrino-support",
+      "npm": "@dotrino/support",
+      "current": "0.10.2",
+      "protocol": 1,
+      "requires": {
+        "store": ">=0.8.0"
+      }
+    },
+    "telegram-bot": {
+      "repo": "imdotrino/dotrino-telegram-claude-bot",
+      "npm": "@dotrino/telegram-bot",
+      "current": "0.3.3",
+      "protocol": 1,
+      "requires": {
+        "tunnel": ">=0.2.0",
+        "update": ">=0.7.0"
+      }
+    },
+    "tutorial": {
+      "repo": "imdotrino/dotrino-tutorial",
+      "npm": "@dotrino/tutorial",
+      "current": "0.2.2",
+      "protocol": 1,
+      "requires": {}
+    },
+    "webrtc": {
+      "repo": "imdotrino/dotrino-webrtc",
+      "npm": "@dotrino/webrtc",
+      "current": "0.1.1",
+      "protocol": 1,
+      "requires": {}
+    },
+    "ar": {
+      "repo": "imdotrino/dotrino-ar",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.120.0",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "content-client": ">=0.3.1",
+        "remote-agent": ">=0.22.0"
+      }
+    },
+    "base64": {
+      "repo": "imdotrino/dotrino-base64",
+      "current": "1.0.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "store": ">=0.8.0"
+      }
+    },
+    "chat": {
+      "repo": "imdotrino/dotrino-chat",
+      "current": "0.0.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "profile": ">=0.3.1",
+        "proxy-client": ">=0.22.0"
+      }
+    },
+    "chess": {
+      "repo": "imdotrino/dotrino-chess",
+      "current": "0.0.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "nav": ">=0.2.1",
+        "store": ">=0.8.0",
+        "lobby": ">=0.1.5",
+        "profile": ">=0.3.1",
+        "proxy-client": ">=0.22.0",
+        "share": ">=0.3.0",
+        "tutorial": ">=0.1.1"
+      }
+    },
+    "critters": {
+      "repo": "imdotrino/dotrino-critters",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "notifications": ">=0.4.0",
+        "proxy-client": ">=0.21.0",
+        "support": ">=0.9.0",
+        "tutorial": ">=0.1.1"
+      }
+    },
+    "cuarenta": {
+      "repo": "imdotrino/dotrino-cuarenta",
+      "current": "0.1.1",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.8.0",
+        "lobby": ">=0.1.5",
+        "profile": ">=0.3.1",
+        "proxy-client": ">=0.22.0",
+        "share": ">=0.3.0",
+        "tutorial": ">=0.1.1"
+      }
+    },
+    "diamonds": {
+      "repo": "imdotrino/dotrino-diamonds",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "notifications": ">=0.4.0",
+        "proxy-client": ">=0.21.0"
+      }
+    },
+    "eco": {
+      "repo": "imdotrino/dotrino-eco",
+      "current": "0.2.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.120.0",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "content-client": ">=0.3.1",
+        "geo": ">=0.2.0",
+        "notifications": ">=0.4.0",
+        "profile": ">=0.3.1",
+        "proxy-client": ">=0.36.1",
+        "remote-agent": ">=0.22.0"
+      }
+    },
+    "expenses": {
+      "repo": "imdotrino/dotrino-expenses",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.120.0",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.11.0",
+        "ai": ">=0.1.0",
+        "dictation": ">=0.1.0",
+        "proxy-client": ">=0.36.1",
+        "remote-agent": ">=0.22.0"
+      }
+    },
+    "facturero": {
+      "repo": "imdotrino/dotrino-facturero",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.11.0"
+      }
+    },
+    "favicon": {
+      "repo": "imdotrino/dotrino-favicon-generator",
+      "current": "1.0.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "store": ">=0.8.0"
+      }
+    },
+    "gridgame": {
+      "repo": "imdotrino/dotrino-gridgame",
+      "current": "0.0.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.122.0",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "nav": ">=0.2.1",
+        "store": ">=0.14.0",
+        "profile": ">=0.3.1",
+        "proxy-client": ">=0.27.0",
+        "remote-agent": ">=0.1.0"
+      }
+    },
+    "gymbro": {
+      "repo": "imdotrino/dotrino-gymbro",
+      "current": "1.0.0",
+      "protocol": 1,
+      "requires": {
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "notifications": ">=0.4.0"
+      }
+    },
+    "here": {
+      "repo": "imdotrino/dotrino-here",
+      "current": "0.0.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "store": ">=0.6.0",
+        "qr": ">=0.1.0"
+      }
+    },
+    "home": {
+      "repo": "imdotrino/dotrino-home",
+      "current": "0.0.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "notifications": ">=0.4.0",
+        "proxy-client": ">=0.27.0",
+        "support": ">=0.9.0"
+      }
+    },
+    "ia": {
+      "repo": "imdotrino/dotrino-ia",
+      "deprecated": "2026-10-07: retired, replaced by terminal (dotrino-terminal)",
+      "current": "0.2.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.120.0",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.8.0",
+        "proxy-client": ">=0.36.1",
+        "remote-agent": ">=0.22.0"
+      }
+    },
+    "mundial": {
+      "repo": "imdotrino/dotrino-mundial",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "store": ">=0.8.0"
+      }
+    },
+    "myip": {
+      "repo": "imdotrino/dotrino-myip",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "store": ">=0.8.0"
+      }
+    },
+    "offroad": {
+      "repo": "imdotrino/dotrino-offroad",
+      "current": "0.24.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "share": ">=0.3.0",
+        "support": ">=0.9.0"
+      }
+    },
+    "padel": {
+      "repo": "imdotrino/dotrino-padel-contador",
+      "current": "0.4.1",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "lobby": ">=0.10.0",
+        "proxy-client": ">=0.22.0",
+        "share": ">=0.3.0"
+      }
+    },
+    "profile-app": {
+      "repo": "imdotrino/dotrino-profile-app",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.122.0",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "store": ">=0.8.0",
+        "profile": ">=0.7.0",
+        "proxy-client": ">=0.27.0",
+        "qr": ">=0.1.0"
+      }
+    },
+    "pronostico": {
+      "repo": "imdotrino/dotrino-pronostico-mundialista",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "notifications": ">=0.4.0",
+        "profile": ">=0.10.0",
+        "proxy-client": ">=0.22.0",
+        "qr": ">=0.1.0",
+        "share": ">=0.3.0",
+        "tutorial": ">=0.1.1"
+      }
+    },
+    "qrgenerator": {
+      "repo": "imdotrino/dotrino-qrgenerator",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "store": ">=0.8.0",
+        "qr": ">=0.3.0"
+      }
+    },
+    "qrreader": {
+      "repo": "imdotrino/dotrino-qrreader",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "store": ">=0.8.0",
+        "qr": ">=0.2.0"
+      }
+    },
+    "qrshare": {
+      "repo": "imdotrino/dotrino-qrshare",
+      "current": "0.4.0",
+      "protocol": 1,
+      "requires": {
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "identity": ">=0.140.0",
+        "proxy-client": ">=0.35.0",
+        "qr": ">=0.1.0"
+      }
+    },
+    "recorder": {
+      "repo": "imdotrino/dotrino-recorder",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "compat": ">=0.1.0"
+      }
+    },
+    "remote-desktop": {
+      "repo": "imdotrino/dotrino-remote-desktop",
+      "current": "0.18.1",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.120.0",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "store": ">=0.6.0",
+        "proxy-client": ">=0.36.1",
+        "remote-agent": ">=0.22.0"
+      }
+    },
+    "reputation-app": {
+      "repo": "imdotrino/dotrino-reputation-app",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.7.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "profile": ">=0.3.1",
+        "support": ">=0.9.0"
+      }
+    },
+    "sudoku": {
+      "repo": "imdotrino/dotrino-sudoku",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "share": ">=0.3.0",
+        "support": ">=0.9.0",
+        "tutorial": ">=0.1.1"
+      }
+    },
+    "terminal": {
+      "repo": "imdotrino/dotrino-terminal",
+      "current": "0.17.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.120.0",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.8.0",
+        "notifications": ">=0.6.0",
+        "proxy-client": ">=0.36.1",
+        "remote-agent": ">=0.22.0"
+      }
+    },
+    "trivia": {
+      "repo": "imdotrino/dotrino-trivia",
+      "current": "0.1.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "support": ">=0.9.0"
+      }
+    },
+    "trueque": {
+      "repo": "imdotrino/dotrino-trueque",
+      "current": "0.1.0",
+      "protocol": 2,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.1.1",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "compat": ">=0.1.0",
+        "geo": ">=0.2.0",
+        "profile": ">=0.21.0",
+        "proxy-client": ">=0.44.0"
+      }
+    },
+    "wallet": {
+      "repo": "imdotrino/dotrino-wallet",
+      "current": "0.2.0",
+      "protocol": 1,
+      "requires": {
+        "identity": ">=0.96.1",
+        "reputation": ">=0.5.0",
+        "theme": ">=0.1.0",
+        "topbar": ">=0.16.0",
+        "install": ">=0.3.0",
+        "nav": ">=0.2.1",
+        "store": ">=0.6.0",
+        "qr": ">=0.1.0",
+        "share": ">=0.3.0"
       }
     }
   },

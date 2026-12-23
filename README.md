@@ -5,7 +5,8 @@ qué protocolo habla, qué necesita de las demás y qué versiones se saben rota
 
 Dos cosas en un repo:
 
-- **`manifests/*.json`** — los datos. Se editan aquí, a mano.
+- **`manifests/*.json`** — los datos. Se editan aquí, a mano. `npm test` regenera
+  `src/manifests.js` antes de probar; los dos archivos van en el mismo commit.
 - **`@dotrino/roadmap`** — la pieza de consulta. Cada producto la importa en vez de abrir
   el JSON por su cuenta: treinta piezas parseando el mismo archivo a su manera son treinta
   formas de equivocarse, y ninguna hace ruido al equivocarse.
