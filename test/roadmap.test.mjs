@@ -7,9 +7,10 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {
   manifestNames, loadManifest, products, productOf, currentOf,
-  requirementFor, meets, brokenOf, summary
+  requirementFor, meets, brokenOf, deprecatedOf, deprecationOf, summary
 } from '../src/index.js'
-import { satisfies, parseVersion } from '@dotrino/compat/ranges'
+import { check, declare } from '@dotrino/compat'
+import { satisfies, parseVersion, compareVersions } from '@dotrino/compat/ranges'
 
 const m = loadManifest()
 
@@ -97,6 +98,47 @@ test('la lista de rotas usa rangos que se entienden', () => {
   }
 })
 
+/** Un piso por encima de lo vigente mandaría a la gente a una versión que no existe. */
+test('cada deprecada trae producto conocido, piso ya publicado, porqué y arreglo', () => {
+  const seen = new Set()
+  for (const d of deprecatedOf(m)) {
+    assert.ok(products(m).includes(d.product), `deprecada "${d.product}", que el registro no conoce`)
+    assert.ok(!seen.has(d.product), `${d.product}: un producto lleva un solo piso`)
+    seen.add(d.product)
+    assert.ok(parseVersion(d.below), `${d.product}: "${d.below}" no tiene forma x.y.z`)
+    assert.ok(compareVersions(d.below, currentOf(m, d.product)) <= 0, `${d.product}: el piso ${d.below} pasa de la vigente`)
+    assert.ok(d.why, `${d.product}: sin porqué`)
+    assert.ok(d.fix, `${d.product}: hay que decir qué hacer`)
+    assert.equal(deprecationOf(m, { product: d.product, version: currentOf(m, d.product) }), null)
+  }
+})
+
+test('deprecationOf: por debajo del piso sí; desde el piso, otro producto o sin forma, no', () => {
+  const reg = { deprecated: [{ product: 'vaultd', below: '0.209.0', why: 'x', fix: 'y' }] }
+  const of = (product, version) => deprecationOf(reg, { product, version })?.below ?? null
+  assert.equal(of('vaultd', '0.208.1'), '0.209.0')
+  assert.equal(of('vaultd', '0.99.0'), '0.209.0')
+  assert.equal(of('vaultd', '0.209.0'), null)
+  assert.equal(of('vaultd', '0.210.0'), null)
+  assert.equal(of('vault', '0.1.0'), null)
+  assert.equal(of('vaultd', 'latest'), null)
+  assert.equal(deprecationOf({}, { product: 'vaultd', version: '0.1.0' }), null)
+})
+
+/**
+ * DEPRECADA NO ES ROTA. Una bóveda de Mac o Windows no tiene todavía a dónde subir: si estas
+ * versiones entraran en `broken`, la bóveda las enseñaría como que no cuadran.
+ */
+test('lo que hoy funciona y está deprecado sigue siendo compatible para compat', () => {
+  const mine = declare({ product: 'vaultd', version: '0.209.0', protocol: 1 })
+  for (const [product, version] of [['vaultd', '0.207.5'], ['vaultd', '0.208.1'], ['vault', '0.132.1'],
+    ['remote-agent', '0.71.0'], ['terminal-agent', '0.81.1'], ['identity', '0.146.4'], ['proxy-client', '0.84.1']]) {
+    assert.ok(deprecationOf(m, { product, version }), `${product} ${version} tiene que estar deprecada`)
+    const v = check({ mine, theirs: declare({ product, version, protocol: 1 }), broken: brokenOf(m) })
+    assert.equal(v.compatible, true, `${product} ${version}: ${v.reason}`)
+  }
+})
+
 test('meets: sin exigencia se cumple; con exigencia se comprueba', () => {
   assert.equal(meets(m, { product: 'identity', peer: 'lo-que-sea', version: '0.0.1' }).ok, true,
     'no exigir es una decisión, no una laguna')
@@ -119,9 +161,10 @@ test('el resumen es lo que el administrador enseña', () => {
   assert.equal(s.manifest, 'dotrino')
   assert.ok(s.products.find((p) => p.product === 'vaultd').current)
   assert.ok(Array.isArray(s.broken))
+  assert.deepEqual(s.deprecated, deprecatedOf(m))
 })
 
 test('requirementFor: null cuando no exige nada', () => {
-  assert.equal(requirementFor(m, 'identity', 'vaultd'), null)
+  assert.equal(requirementFor(m, 'compat', 'vaultd'), null)
   assert.equal(requirementFor(m, 'no-existe', 'identity'), null)
 })

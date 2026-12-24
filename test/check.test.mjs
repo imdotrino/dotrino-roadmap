@@ -4,7 +4,7 @@
  */
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { checkInstalled, installedFromLock, productByNpm } from '../src/check.js'
+import { checkInstalled, installedFromLock, productByNpm, formatReport } from '../src/check.js'
 
 const m = {
   products: {
@@ -36,6 +36,19 @@ test('una versión ROTA falla, también escondida dentro de otro paquete', () =>
   assert.equal(r.ok, false)
   assert.equal(r.problems[0].kind, 'broken')
   assert.equal(r.problems[0].fix, 'sube')
+})
+
+test('una DEPRECADA avisa y deja publicar; si además está rota, solo sale como rota', () => {
+  const reg = { ...m, deprecated: [{ product: 'vault', below: '0.79.0', why: 'en claro', fix: 'sube' }] }
+  const run = (v) => checkInstalled(reg, { installed: installedFromLock(lock({ 'node_modules/@dotrino/vault': v })) })
+  const old = run('0.78.0')
+  assert.equal(old.ok, true)
+  assert.deepEqual(old.warnings.map((w) => w.kind), ['deprecated'])
+  assert.match(formatReport(old), /^! @dotrino\/vault@0\.78\.0 is deprecated .*use 0\.79\.0 or later/)
+  assert.deepEqual(run('0.79.0').warnings, [])
+  const broken = run('0.52.0')
+  assert.equal(broken.ok, false)
+  assert.deepEqual(broken.warnings, [])
 })
 
 test('no cumplir los `requires` del producto falla', () => {

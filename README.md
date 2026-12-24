@@ -49,6 +49,26 @@ manifiesto de verdad — «esto y lo que venga»:
 Solo `x.y.z`: sin prereleases, sin `^` ni `~`. **Lo que no se entiende no pasa** — un rango
 con una forma rara es un «no», nunca un «adelante».
 
+## Rota o deprecada
+
+| | Qué significa | Cómo se escribe | Qué hace |
+|---|---|---|---|
+| `broken` | falla | versiones exactas | la bóveda lo enseña como que no cuadra, y el chequeo de CI **no deja publicar** |
+| `deprecated` | **funciona**, y hay que subir igual (hoy: habla en claro por el proxio) | un piso: `below` es la primera versión buena | aviso en el chequeo de CI, y nada más |
+
+```json
+{ "product": "proxy-client", "below": "0.85.0", "why": "…", "fix": "sube a @dotrino/proxy-client 0.85.0" }
+```
+
+- `below` tiene que estar **publicado**: una prueba para si pasa del `current`. Lo que habla en
+  claro y todavía no tiene versión a la que subir entra el día que esa versión salga.
+- Si alguien no puede subir (la bóveda de Mac y Windows, mientras no haya instalador), el `fix`
+  lo dice.
+- Se consulta con `deprecatedOf(m)` y `deprecationOf(m, { product, version })`. **No se le pasa a
+  `check` de compat**: lo daría por incompatible.
+- Quien lleve un `@dotrino/roadmap` anterior a 0.4.107 no conoce la lista y la ignora.
+- El `deprecated` de una **ficha** (`ia-agent`) es otra cosa: el producto entero está retirado.
+
 ## Los rangos NO vetan en marcha
 
 Es a propósito, para no tener dos puertas para lo mismo:
@@ -81,6 +101,7 @@ Con la ÚLTIMA versión publicada, que trae la lista de rotas más nueva. Lee la
 | `broken` | una dependencia en una versión marcada rota | **falla** (sale con 1) |
 | `requires` | el producto necesita de un pilar más de lo que trae | **falla** |
 | `undeclared` | usa un pilar que su ficha no declara | aviso |
+| `deprecated` | una dependencia por debajo del piso de `deprecated` | aviso |
 
 El producto se deduce del `name` del `package.json` (el `npm` de la ficha) o del repo de
 git (`repo`). Va en el `release.yml` de cada paquete, **antes de publicar**: eso sí frena, y

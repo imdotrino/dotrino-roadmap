@@ -11,14 +11,17 @@
  *   · `broken`   — una dependencia en una versión marcada rota.          → falla
  *   · `requires` — el producto necesita de un pilar más de lo que trae.  → falla
  *   · `undeclared` — usa un pilar del registro que su ficha no declara.  → aviso
+ *   · `deprecated` — una dependencia por debajo del piso de `deprecated`. → aviso
  *
- * Lo último es aviso y no fallo a propósito: una ficha incompleta es deuda del registro, no
+ * Lo deprecado es aviso porque FUNCIONA: frenar aquí dejaría sin poder publicar un arreglo a
+ * quien todavía no puede subir. Lo no declarado es aviso y no fallo a propósito: una ficha incompleta es deuda del registro, no
  * un paquete roto. Pero se dice, porque una ficha vacía es justo lo que dejó pasar al proxio.
  *
  * Puro: recibe el manifiesto y lo instalado, no toca el disco (eso es de `bin/`).
  */
 import { satisfies } from '@dotrino/compat/ranges'
 import { isBroken } from '@dotrino/compat'
+import { deprecationOf } from './index.js'
 
 /** @typedef {import('./index.js').Manifest} Manifest */
 
@@ -40,7 +43,10 @@ import { isBroken } from '@dotrino/compat'
  *   | { kind: 'unknown-product', product: string }} Problem
  */
 
-/** @typedef {{ kind: 'undeclared', dep: string, version: string, product: string }} Warning */
+/**
+ * @typedef {{ kind: 'undeclared', dep: string, version: string, product: string }
+ *   | { kind: 'deprecated', dep: string, version: string, path: string, below: string, why: string, fix: string }} Warning
+ */
 
 /** @typedef {{ ok: boolean, problems: Problem[], warnings: Warning[] }} CheckResult */
 
@@ -106,7 +112,12 @@ export function checkInstalled (m, { product = null, installed = [], direct = nu
     const peer = productByNpm(m, dep.name)
     if (!peer) continue
     const b = isBroken(broken, { product: peer, version: dep.version })
-    if (b) problems.push({ kind: 'broken', dep: dep.name, version: dep.version, path: dep.path, why: b.why || '', fix: b.fix || '' })
+    if (b) {
+      problems.push({ kind: 'broken', dep: dep.name, version: dep.version, path: dep.path, why: b.why || '', fix: b.fix || '' })
+      continue   // rota ya dice que hay que subir
+    }
+    const d = deprecationOf(m, { product: peer, version: dep.version })
+    if (d) warnings.push({ kind: 'deprecated', dep: dep.name, version: dep.version, path: dep.path, below: d.below, why: d.why, fix: d.fix })
   }
 
   if (product) {
@@ -145,7 +156,11 @@ export function formatReport ({ problems, warnings }, { product = null } = {}) {
     else if (p.kind === 'requires') L.push(`✖ ${p.product} needs ${p.dep} ${p.range}, and ${p.version} is installed`)
     else if (p.kind === 'unknown-product') L.push(`✖ the registry does not know the product "${p.product}"`)
   }
-  for (const w of warnings) L.push(`! ${w.product} uses ${w.dep}@${w.version} but its entry in the registry does not declare it (requires)`)
+  for (const w of warnings) {
+    // El `why` y el `fix` de una deprecada están en español y el log va en inglés (§8.1).
+    if (w.kind === 'deprecated') L.push(`! ${w.dep}@${w.version} is deprecated (${w.path}): use ${w.below} or later; reason and fix are under "deprecated" in the manifest`)
+    else L.push(`! ${w.product} uses ${w.dep}@${w.version} but its entry in the registry does not declare it (requires)`)
+  }
   if (!L.length) L.push(`✔ roadmap: nothing broken${product ? `, and ${product} meets its requires` : ''}`)
   return L.join('\n')
 }

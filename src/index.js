@@ -41,12 +41,21 @@ import { MANIFESTS } from './manifests.js'
  */
 
 /**
+ * @typedef {object} DeprecatedEntry  un piso: lo anterior FUNCIONA, y hay que subir igual
+ * @property {string} product
+ * @property {string} below     la primera versión buena (`x.y.z`); lo anterior está deprecado
+ * @property {string} why
+ * @property {string} fix
+ */
+
+/**
  * @typedef {object} Manifest
  * @property {string} manifest
  * @property {number} seq
  * @property {string} issued
  * @property {string} [note]
  * @property {Record<string, Product>} products
+ * @property {DeprecatedEntry[]} [deprecated]  desde la 0.4.107
  * @property {BrokenEntry[]} broken
  */
 
@@ -153,11 +162,32 @@ export function meets (m, { product, peer, version }) {
 export const brokenOf = (m) => Array.isArray(m?.broken) ? m.broken : []
 
 /**
+ * Los pisos de lo DEPRECADO. No es la lista de rotas y no se le pasa a `check` de compat:
+ * una rota falla, una deprecada funciona y conviene subirla (hoy: habla en claro por el
+ * proxio). Mezclarlas pintaría de «no cuadra» a quien trabaja bien y frenaría sus releases.
+ * @param {Manifest|null|undefined} m
+ * @returns {DeprecatedEntry[]}
+ */
+export const deprecatedOf = (m) => Array.isArray(m?.deprecated) ? m.deprecated : []
+
+/**
+ * La entrada que deprecia esta versión, o `null`. Una versión que no se entiende da `null`:
+ * esto solo avisa, y no puede afirmar nada de lo que no sabe leer.
+ * @param {Manifest|null|undefined} m
+ * @param {{ product: string, version: string }} who
+ * @returns {DeprecatedEntry|null}
+ */
+export function deprecationOf (m, { product, version }) {
+  return deprecatedOf(m).find((d) => d.product === product && satisfies(version, `<${d.below}`)) || null
+}
+
+/**
  * @typedef {object} Summary
  * @property {string|null} manifest
  * @property {number|null} seq
  * @property {string|null} issued
  * @property {{ product: string, current: string|null, protocol: number|null, requires: Record<string, string|string[]> }[]} products
+ * @property {DeprecatedEntry[]} deprecated
  * @property {BrokenEntry[]} broken
  */
 
@@ -177,8 +207,9 @@ export function summary (m) {
       protocol: productOf(m, p)?.protocol ?? null,
       requires: productOf(m, p)?.requires || {}
     })),
+    deprecated: deprecatedOf(m),
     broken: brokenOf(m)
   }
 }
 
-export default { manifestNames, loadManifest, products, productOf, currentOf, requirementFor, meets, brokenOf, summary }
+export default { manifestNames, loadManifest, products, productOf, currentOf, requirementFor, meets, brokenOf, deprecatedOf, deprecationOf, summary }
