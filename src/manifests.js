@@ -52,14 +52,14 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.31.1",
+        "current": "0.32.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.146.0",
-          "proxy-client": ">=0.77.0",
+          "proxy-client": ">=0.86.0",
           "store": ">=0.15.1",
           "proxy": "1.6.1+",
-          "profile": ">=0.22.4",
+          "profile": ">=0.23.0",
           "install": ">=0.1.1",
           "nav": ">=0.2.1",
           "reputation": ">=0.7.0",
@@ -73,11 +73,11 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger-android": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.25.0",
+        "current": "0.32.0",
         "protocol": 2,
         "requires": {
           "proxy": "1.6.0+",
-          "native": ">=0.77.0"
+          "native": ">=0.82.0"
         }
       },
       "messenger-ios": {
@@ -91,7 +91,7 @@ export const MANIFESTS = Object.freeze({
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.81.0",
+        "current": "0.82.0",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
@@ -213,7 +213,7 @@ export const MANIFESTS = Object.freeze({
       "profile": {
         "repo": "imdotrino/dotrino-profile",
         "npm": "@dotrino/profile",
-        "current": "0.22.4",
+        "current": "0.23.0",
         "protocol": 1,
         "requires": {
           "identity": ">=0.33.0",
@@ -236,7 +236,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.85.0",
+        "current": "0.86.0",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -1405,6 +1405,15 @@ export const MANIFESTS = Object.freeze({
       }
     ],
     "broken": [
+      {
+        "product": "messenger-android",
+        "versions": [
+          "0.31.0",
+          "0.31.1"
+        ],
+        "why": "enseña avisos sin perfil ni chat cuando el mensaje no baja a tiempo, y a veces pierde uno con la app dormida",
+        "fix": "sube el messenger de Android a 0.32.0"
+      },
       {
         "product": "node",
         "versions": "0.4.0",
