@@ -8,8 +8,8 @@
 export const MANIFESTS = Object.freeze({
   "dotrino": {
     "manifest": "dotrino",
-    "seq": 53,
-    "issued": "2026-12-24T13:06:57.957Z",
+    "seq": 54,
+    "issued": "2026-12-24T13:38:15.079Z",
     "note": "Registro comun de compatibilidad del ecosistema. Se edita a mano en este repo y se consulta con @dotrino/roadmap. Rangos: ver @dotrino/compat/ranges (x.y.z, >= > <= <, «a - b», «*», o una lista que es un O).",
     "products": {
       "compat": {
@@ -517,7 +517,7 @@ export const MANIFESTS = Object.freeze({
       },
       "app": {
         "repo": "imdotrino/dotrino-app",
-        "current": "0.4.33",
+        "current": "0.4.35",
         "protocol": 1,
         "requires": {
           "proxy": "1.6.0+",
@@ -527,7 +527,7 @@ export const MANIFESTS = Object.freeze({
       },
       "app-ios": {
         "repo": "imdotrino/dotrino-app",
-        "current": "0.4.33",
+        "current": "0.4.35",
         "protocol": 1,
         "requires": {
           "proxy": "1.6.0+",
