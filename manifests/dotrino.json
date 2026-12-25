@@ -1,7 +1,7 @@
 {
   "manifest": "dotrino",
-  "seq": 56,
-  "issued": "2026-12-25T16:03:42.000Z",
+  "seq": 57,
+  "issued": "2026-12-25T16:24:17.000Z",
   "note": "Registro comun de compatibilidad del ecosistema. Se edita a mano en este repo y se consulta con @dotrino/roadmap. Rangos: ver @dotrino/compat/ranges (x.y.z, >= > <= <, «a - b», «*», o una lista que es un O).",
   "products": {
     "compat": {
@@ -646,12 +646,12 @@
     },
     "tiktok-live": {
       "repo": "imdotrino/dotrino-tiktok-live",
-      "current": "0.2.2",
+      "current": "0.3.0",
       "protocol": 1,
       "requires": {
         "remote-agent": ">=0.65.1",
         "identity": ">=0.146.1",
-        "proxy-client": ">=0.76.0",
+        "proxy-client": ">=0.84.1",
         "reputation": ">=0.13.0",
         "verifier": ">=0.4.0",
         "vault": ">=0.131.2",
@@ -1427,6 +1427,12 @@
       "below": "0.1.1",
       "why": "manda en claro por el proxio las señales de conexión, que llevan las direcciones de la red local",
       "fix": "recarga trueque.dotrino.com para tener la 0.1.1"
+    },
+    {
+      "product": "tiktok-live",
+      "below": "0.3.0",
+      "why": "pide a Euler Stream, un tercero, que firme la conexión al directo: ve a qué directo te conectas y corta al pasar de su cupo gratis",
+      "fix": "sube a dotrino-tiktok-live 0.3.0: lee el directo desde TikTok, sin terceros"
     }
   ],
   "broken": [
