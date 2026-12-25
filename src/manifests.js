@@ -91,7 +91,7 @@ export const MANIFESTS = Object.freeze({
       },
       "native": {
         "repo": "imdotrino/dotrino-native",
-        "current": "0.82.0",
+        "current": "0.82.1",
         "protocol": 1,
         "requires": {
           "vaultd": ">=0.200.0",
@@ -213,7 +213,7 @@ export const MANIFESTS = Object.freeze({
       "profile": {
         "repo": "imdotrino/dotrino-profile",
         "npm": "@dotrino/profile",
-        "current": "0.23.0",
+        "current": "0.23.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.33.0",
@@ -1402,6 +1402,12 @@ export const MANIFESTS = Object.freeze({
         "below": "0.64.13",
         "why": "empareja y entra con contraseña en claro por el proxio",
         "fix": "sube a la extensión 0.64.13 (por el canal propio se actualiza sola desde pass.dotrino.com/app; si la tienes de la tienda de Chrome o de Firefox, espera la próxima versión de la tienda). Para emparejar de cero o entrar con contraseña pide una bóveda 0.209.0 o posterior; lo ya emparejado sigue igual"
+      },
+      {
+        "product": "native",
+        "below": "0.82.1",
+        "why": "firma la nota privada dentro de la calificación, y la app se la manda a quien pregunta por esa persona",
+        "fix": "sube dotrino-native a la 0.82.1"
       }
     ],
     "broken": [
