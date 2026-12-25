@@ -52,7 +52,7 @@ export const MANIFESTS = Object.freeze({
       },
       "messenger": {
         "repo": "imdotrino/dotrino-messenger",
-        "current": "0.32.0",
+        "current": "0.32.1",
         "protocol": 2,
         "requires": {
           "identity": ">=0.146.0",
@@ -236,7 +236,7 @@ export const MANIFESTS = Object.freeze({
       "proxy-client": {
         "repo": "imdotrino/dotrino-proxy-client",
         "npm": "@dotrino/proxy-client",
-        "current": "0.86.0",
+        "current": "0.86.1",
         "protocol": 2,
         "requires": {
           "identity": ">=0.53.0",
@@ -246,7 +246,7 @@ export const MANIFESTS = Object.freeze({
       "remote-agent": {
         "repo": "imdotrino/dotrino-remote-agent",
         "npm": "@dotrino/remote-agent",
-        "current": "0.72.0",
+        "current": "0.72.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.147.0",
@@ -291,7 +291,7 @@ export const MANIFESTS = Object.freeze({
       "terminal-agent": {
         "repo": "imdotrino/dotrino-terminal",
         "npm": "@dotrino/terminal-agent",
-        "current": "0.82.0",
+        "current": "0.82.1",
         "protocol": 2,
         "requires": {
           "remote-agent": ">=0.72.0",
@@ -307,7 +307,7 @@ export const MANIFESTS = Object.freeze({
       "remote-desktop-agent": {
         "repo": "imdotrino/dotrino-remote-desktop",
         "npm": "@dotrino/remote-desktop-agent",
-        "current": "0.13.0",
+        "current": "0.13.1",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.72.0",
@@ -451,7 +451,7 @@ export const MANIFESTS = Object.freeze({
       "vaultd": {
         "repo": "imdotrino/dotrino-vault",
         "npm": "@dotrino/vaultd",
-        "current": "0.209.0",
+        "current": "0.209.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.146.1",
@@ -1217,7 +1217,7 @@ export const MANIFESTS = Object.freeze({
       },
       "remote-desktop": {
         "repo": "imdotrino/dotrino-remote-desktop",
-        "current": "0.19.0",
+        "current": "0.19.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.147.0",
@@ -1265,7 +1265,7 @@ export const MANIFESTS = Object.freeze({
       },
       "terminal": {
         "repo": "imdotrino/dotrino-terminal",
-        "current": "0.18.0",
+        "current": "0.18.1",
         "protocol": 1,
         "requires": {
           "identity": ">=0.147.0",
@@ -1297,7 +1297,7 @@ export const MANIFESTS = Object.freeze({
       },
       "trueque": {
         "repo": "imdotrino/dotrino-trueque",
-        "current": "0.1.0",
+        "current": "0.1.1",
         "protocol": 2,
         "requires": {
           "identity": ">=0.96.1",
@@ -1408,6 +1408,18 @@ export const MANIFESTS = Object.freeze({
         "below": "0.82.1",
         "why": "firma la nota privada dentro de la calificación, y la app se la manda a quien pregunta por esa persona",
         "fix": "sube dotrino-native a la 0.82.1"
+      },
+      {
+        "product": "messenger",
+        "below": "0.32.0",
+        "why": "manda en claro por el proxio las señales de conexión, que llevan las direcciones de la red local",
+        "fix": "recarga messenger.dotrino.com para tener la 0.32.1; en Android, sube a la 0.32.0"
+      },
+      {
+        "product": "trueque",
+        "below": "0.1.1",
+        "why": "manda en claro por el proxio las señales de conexión, que llevan las direcciones de la red local",
+        "fix": "recarga trueque.dotrino.com para tener la 0.1.1"
       }
     ],
     "broken": [
