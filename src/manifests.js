@@ -8,8 +8,8 @@
 export const MANIFESTS = Object.freeze({
   "dotrino": {
     "manifest": "dotrino",
-    "seq": 55,
-    "issued": "2026-12-24T17:59:29.000Z",
+    "seq": 56,
+    "issued": "2026-12-25T16:03:42.000Z",
     "note": "Registro comun de compatibilidad del ecosistema. Se edita a mano en este repo y se consulta con @dotrino/roadmap. Rangos: ver @dotrino/compat/ranges (x.y.z, >= > <= <, «a - b», «*», o una lista que es un O).",
     "products": {
       "compat": {
@@ -277,14 +277,14 @@ export const MANIFESTS = Object.freeze({
       "tunnel": {
         "repo": "imdotrino/dotrino-tunnel",
         "npm": "@dotrino/tunnel",
-        "current": "0.5.7",
+        "current": "0.6.0",
         "protocol": 2,
         "requires": {
-          "identity": ">=0.127.0",
-          "remote-agent": ">=0.30.0",
-          "vault": ">=0.115.0",
-          "proxy-client": ">=0.44.1",
-          "store": ">=0.12.3",
+          "identity": ">=0.147.0",
+          "remote-agent": ">=0.72.0",
+          "vault": ">=0.135.0",
+          "proxy-client": ">=0.85.0",
+          "store": ">=0.15.2",
           "update": ">=0.19.0"
         }
       },
@@ -694,12 +694,15 @@ export const MANIFESTS = Object.freeze({
       "mcp": {
         "repo": "imdotrino/dotrino-mcp",
         "npm": "@dotrino/mcp",
-        "current": "0.2.1",
+        "current": "0.3.0",
         "protocol": 1,
         "requires": {
-          "tunnel": ">=0.5.7",
-          "remote-agent": ">=0.71.0",
-          "vault": ">=0.132.1",
+          "tunnel": ">=0.6.0",
+          "identity": ">=0.147.0",
+          "remote-agent": ">=0.72.0",
+          "vault": ">=0.135.0",
+          "proxy-client": ">=0.85.0",
+          "store": ">=0.15.2",
           "update": ">=0.19.0"
         }
       },
@@ -1331,6 +1334,18 @@ export const MANIFESTS = Object.freeze({
       }
     },
     "deprecated": [
+      {
+        "product": "tunnel",
+        "below": "0.6.0",
+        "why": "sin bóveda, su identidad es de un modelo que la 0.6.0 ya no acepta: al actualizarse solo, ese túnel se para. Con bóveda, empareja en claro por el proxio",
+        "fix": "sube a @dotrino/tunnel 0.6.0. Un túnel sin bóveda se crea de nuevo con otro --name, y su dirección cambia; uno emparejado sigue igual"
+      },
+      {
+        "product": "mcp",
+        "below": "0.3.0",
+        "why": "lleva un @dotrino/tunnel anterior a 0.6.0: al actualizarse solo, el conector se queda sin conexión",
+        "fix": "antes de subir, dotrino-mcp update --approval on. Instala @dotrino/mcp 0.3.0 en otra carpeta y crea el conector de nuevo con otro --name; su dirección cambia"
+      },
       {
         "product": "vaultd",
         "below": "0.209.0",
