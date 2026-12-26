@@ -1300,7 +1300,7 @@ export const MANIFESTS = Object.freeze({
       },
       "trueque": {
         "repo": "imdotrino/dotrino-trueque",
-        "current": "0.1.1",
+        "current": "0.1.2",
         "protocol": 2,
         "requires": {
           "identity": ">=0.96.1",
