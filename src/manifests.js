@@ -307,15 +307,16 @@ export const MANIFESTS = Object.freeze({
       "remote-desktop-agent": {
         "repo": "imdotrino/dotrino-remote-desktop",
         "npm": "@dotrino/remote-desktop-agent",
-        "current": "0.13.1",
+        "current": "0.14.0",
         "protocol": 1,
         "requires": {
           "remote-agent": ">=0.72.0",
           "proxy-client": ">=0.85.0",
-          "identity": ">=0.147.0",
+          "identity": ">=0.147.1",
           "vault": ">=0.135.0",
           "update": ">=0.19.0",
-          "webrtc": ">=0.1.0"
+          "webrtc": ">=0.1.0",
+          "compat": ">=0.5.1"
         }
       },
       "remote-desktop-desktop": {
@@ -1220,17 +1221,18 @@ export const MANIFESTS = Object.freeze({
       },
       "remote-desktop": {
         "repo": "imdotrino/dotrino-remote-desktop",
-        "current": "0.19.1",
+        "current": "0.20.0",
         "protocol": 1,
         "requires": {
-          "identity": ">=0.147.0",
+          "identity": ">=0.147.1",
           "reputation": ">=0.5.0",
           "theme": ">=0.1.0",
           "topbar": ">=0.16.0",
           "install": ">=0.1.1",
           "store": ">=0.6.0",
           "proxy-client": ">=0.85.0",
-          "remote-agent": ">=0.72.0"
+          "remote-agent": ">=0.72.0",
+          "compat": ">=0.5.1"
         }
       },
       "reputation-app": {
